@@ -1,0 +1,25 @@
+Nov 15 08:52:09 YG001 nginx[590558]:         no file '/usr/local/lib/lua/5.1/resty.so'
+Nov 15 08:52:09 YG001 nginx[590558]:         no file '/usr/local/lib/lua/5.1/loadall.so') in /etc/jingfaka/nginx/nginx.conf:35
+Nov 15 08:52:09 YG001 systemd[1]: jingfaka-web.service: Main process exited, code=exited, status=1/FAILURE
+Nov 15 08:52:09 YG001 systemd[1]: jingfaka-web.service: Failed with result 'exit-code'.
+Nov 15 08:52:15 YG001 systemd[1]: jingfaka-web.service: Scheduled restart job, restart counter is at 9.
+Nov 15 08:52:15 YG001 systemd[1]: Starting jingfaka-web.service - Jingfaka isolated native Nginx on port 18080...
+Nov 15 08:52:15 YG001 nginx[590586]: nginx: [alert] could not open error log file: open() "/etc/jingfaka/nginx/logs/error.log" failed (2: No such file or directory)
+Nov 15 08:52:15 YG001 nginx[590586]: nginx: the configuration file /etc/jingfaka/nginx/nginx.conf syntax is ok
+Nov 15 08:52:15 YG001 nginx[590586]: nginx: configuration file /etc/jingfaka/nginx/nginx.conf test is successful
+Nov 15 08:52:15 YG001 systemd[1]: Started jingfaka-web.service - Jingfaka isolated native Nginx on port 18080.
+Nov 15 08:52:15 YG001 nginx[590597]: nginx: [alert] could not open error log file: open() "/etc/jingfaka/nginx/logs/error.log" failed (2: No such file or directory)
+Nov 15 08:52:15 YG001 nginx[590597]: 2026/11/15 08:52:15 [alert] 590597#0: failed to load the 'resty.core' module (https://github.com/openresty/lua-resty-core); ensure you are using an OpenResty release from https://openresty.org/en/download.html (reason: module 'resty.core' not found:
+Nov 15 08:52:15 YG001 nginx[590597]:         no field package.preload['resty.core']
+Nov 15 08:52:15 YG001 nginx[590597]:         no file './resty/core.lua'
+Nov 15 08:52:15 YG001 nginx[590597]:         no file '/usr/local/share/luajit-2.1.0-beta3/resty/core.lua'
+Nov 15 08:52:15 YG001 nginx[590597]:         no file '/usr/local/share/lua/5.1/resty/core.lua'
+Nov 15 08:52:15 YG001 nginx[590597]:         no file '/usr/local/share/lua/5.1/resty/core/init.lua'
+Nov 15 08:52:15 YG001 nginx[590597]:         no file './resty/core.so'
+Nov 15 08:52:15 YG001 nginx[590597]:         no file '/usr/local/lib/lua/5.1/resty/core.so'
+Nov 15 08:52:15 YG001 nginx[590597]:         no file '/usr/local/lib/lua/5.1/loadall.so'
+Nov 15 08:52:15 YG001 nginx[590597]:         no file './resty.so'
+Nov 15 08:52:15 YG001 nginx[590597]:         no file '/usr/local/lib/lua/5.1/resty.so'
+Nov 15 08:52:15 YG001 nginx[590597]:         no file '/usr/local/lib/lua/5.1/loadall.so') in /etc/jingfaka/nginx/nginx.conf:35
+Nov 15 08:52:15 YG001 systemd[1]: jingfaka-web.service: Main process exited, code=exited, status=1/FAILURE
+Nov 15 08:52:15 YG001 systemd[1]: jingfaka-web.service: Failed with result 'exit-code'.

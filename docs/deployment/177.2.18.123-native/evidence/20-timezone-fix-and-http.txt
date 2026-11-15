@@ -1,0 +1,82 @@
+Canonical Asia/Shanghai timezone configured; app_debug remains false
+active
+enabled
+active
+enabled
+active
+enabled
+[
+  {
+    "check": "home",
+    "status": 200,
+    "expected": 200,
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 33605,
+    "pass": true
+  },
+  {
+    "check": "admin",
+    "status": 200,
+    "expected": 200,
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 8949,
+    "pass": true
+  },
+  {
+    "check": "merchant-login",
+    "status": 200,
+    "expected": 200,
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 8482,
+    "pass": true
+  },
+  {
+    "check": "captcha",
+    "status": 200,
+    "expected": 200,
+    "content_type": "image/png; charset=utf-8",
+    "bytes": 1685,
+    "pass": true
+  },
+  {
+    "check": "static",
+    "status": 200,
+    "expected": 200,
+    "content_type": "application/javascript",
+    "bytes": 95957,
+    "pass": true
+  },
+  {
+    "check": "installer",
+    "status": 404,
+    "expected": 404,
+    "content_type": "text/html",
+    "bytes": 146,
+    "pass": true
+  },
+  {
+    "check": "arbitrary-php",
+    "status": 404,
+    "expected": 404,
+    "content_type": "text/html",
+    "bytes": 146,
+    "pass": true
+  },
+  {
+    "check": "hidden-file",
+    "status": 403,
+    "expected": 403,
+    "content_type": "text/html",
+    "bytes": 146,
+    "pass": true
+  },
+  {
+    "check": "non-public-source",
+    "status": 404,
+    "expected": 404,
+    "content_type": "text/html",
+    "bytes": 146,
+    "pass": true
+  }
+]
+Native service and HTTP checks passed.

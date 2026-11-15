@@ -1,2 +1,8 @@
 # Local CodeGraph index (regenerable; contains source metadata)
 .codegraph/
+
+# Local development credentials (never commit)
+.local/
+
+# Local Python syntax-check cache
+__pycache__/

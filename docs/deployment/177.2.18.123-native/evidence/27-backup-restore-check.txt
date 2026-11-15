@@ -1,0 +1,455 @@
+{
+  "backup": "/var/backups/jingfaka/20261115T085635Z/database.sql",
+  "verification_schema": "jingfaka_restore_check_20261115",
+  "tables": 89,
+  "admins": 1,
+  "row_count_comparison": [
+    {
+      "table": "announce_log",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "article",
+      "live": 17,
+      "restored": 17
+    },
+    {
+      "table": "article_category",
+      "live": 6,
+      "restored": 6
+    },
+    {
+      "table": "auto_unfreeze",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "cash",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "cash_channel",
+      "live": 2,
+      "restored": 2
+    },
+    {
+      "table": "cash_channel_account",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "channel",
+      "live": 35,
+      "restored": 35
+    },
+    {
+      "table": "channel_account",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "complaint",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "complaint_message",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "email_code",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "goods",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "goods_card",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "goods_category",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "goods_coupon",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "goods_pool",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "goods_pool_span",
+      "live": 2,
+      "restored": 2
+    },
+    {
+      "table": "invite_code",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "link",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "merchant_log",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "message",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "nav",
+      "live": 5,
+      "restored": 5
+    },
+    {
+      "table": "order",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "order_api",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "order_card",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "order_master",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "order_query_history",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "pay_type",
+      "live": 10,
+      "restored": 10
+    },
+    {
+      "table": "plugin",
+      "live": 22,
+      "restored": 22
+    },
+    {
+      "table": "plugin_airpayx",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "plugin_airpayxauth",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "plugin_ambassador",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "plugin_chat",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "plugin_codepay_applist",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "plugin_codepay_auth",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "plugin_codepay_order",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "plugin_cross",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "plugin_cross_order",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "plugin_crossauth",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "plugin_custompay_auth",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "plugin_custompay_order",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "plugin_guide",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "plugin_guide_theme",
+      "live": 12,
+      "restored": 12
+    },
+    {
+      "table": "plugin_merchantauth",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "plugin_merchantauth_order",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "plugin_paysafe",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "plugin_paysafe_ipblack",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "plugin_paysafe_ipvisit",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "plugin_poolauth",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "plugin_punish",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "plugin_shopdiy",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "plugin_shopdiy_theme",
+      "live": 11,
+      "restored": 11
+    },
+    {
+      "table": "plugin_tradetask",
+      "live": 4,
+      "restored": 4
+    },
+    {
+      "table": "plugin_tradetask_order",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "rate_group",
+      "live": 1,
+      "restored": 1
+    },
+    {
+      "table": "rate_group_rule",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "rate_group_user",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "shop_iplist",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "sms_code",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "system_auth",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "system_auth_node",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "system_config",
+      "live": 182,
+      "restored": 182
+    },
+    {
+      "table": "system_log",
+      "live": 2,
+      "restored": 0
+    },
+    {
+      "table": "system_menu",
+      "live": 109,
+      "restored": 109
+    },
+    {
+      "table": "system_node",
+      "live": 371,
+      "restored": 257
+    },
+    {
+      "table": "system_sequence",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "system_user",
+      "live": 1,
+      "restored": 1
+    },
+    {
+      "table": "unique_orderno",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "user",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "user_analysis",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "user_channel",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "user_collect",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "user_login_error_log",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "user_login_log",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "user_money_log",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "user_proxy",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "user_rate",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "user_risk",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "verify_email_error_log",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "verify_error_log",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "wechat_fans",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "wechat_fans_tags",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "wechat_keys",
+      "live": 2,
+      "restored": 2
+    },
+    {
+      "table": "wechat_menu",
+      "live": 1,
+      "restored": 1
+    },
+    {
+      "table": "wechat_news",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "wechat_news_article",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "wechat_news_image",
+      "live": 0,
+      "restored": 0
+    },
+    {
+      "table": "wechat_news_media",
+      "live": 0,
+      "restored": 0
+    }
+  ],
+  "live_database_overwritten": false,
+  "verification_schema_retained": true
+}

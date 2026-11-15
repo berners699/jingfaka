@@ -1,0 +1,5 @@
+Nov 15 08:51:26 YG001 systemd[1]: Starting jingfaka-php.service - Jingfaka isolated native PHP 7.0 FPM...
+Nov 15 08:51:27 YG001 php-fpm7.0[590155]: [15-Nov-2026 08:51:27] NOTICE: configuration file /etc/jingfaka/php-fpm.conf test is successful
+Nov 15 08:51:27 YG001 systemd[1]: Started jingfaka-php.service - Jingfaka isolated native PHP 7.0 FPM.
+ls: cannot access '/var/lib/jingfaka/runtime/log': No such file or directory
+ System Error 页面错误！请稍后再试～ ThinkPHP V5.0.24 { 十年磨一剑-为API开发设计的高性能框架 }

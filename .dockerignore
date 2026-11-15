@@ -1,0 +1,11 @@
+**
+!composer.json
+!composer.lock
+!vendor/
+!vendor/**
+!docker/
+!docker/dev/
+!docker/dev/Dockerfile
+!docker/dev/apache.conf
+!docker/dev/php.ini
+!docker/dev/entrypoint.sh

@@ -1,0 +1,79 @@
+● jingfaka-db.service - Jingfaka isolated native MariaDB
+     Loaded: loaded (/etc/systemd/system/jingfaka-db.service; enabled; preset: enabled)
+     Active: active (running) since Sun 2026-11-15 08:50:14 UTC; 1min 22s ago
+   Main PID: 589438 (mariadbd)
+      Tasks: 15 (limit: 2315)
+     Memory: 113.5M (max: 384.0M available: 270.4M peak: 113.8M)
+        CPU: 857ms
+     CGroup: /system.slice/jingfaka-db.service
+             └─589438 /usr/sbin/mariadbd --defaults-file=/etc/jingfaka/database.cnf
+
+Nov 15 08:50:14 YG001 systemd[1]: Started jingfaka-db.service - Jingfaka isolated native MariaDB.
+
+● jingfaka-php.service - Jingfaka isolated native PHP 7.0 FPM
+     Loaded: loaded (/etc/systemd/system/jingfaka-php.service; enabled; preset: enabled)
+     Active: active (running) since Sun 2026-11-15 08:51:27 UTC; 9s ago
+   Main PID: 590157 (php-fpm7.0)
+      Tasks: 1 (limit: 2315)
+     Memory: 17.5M (max: 384.0M available: 366.4M peak: 17.7M)
+        CPU: 112ms
+     CGroup: /system.slice/jingfaka-php.service
+             └─590157 "php-fpm: master process (/etc/jingfaka/php-fpm.conf)"
+
+Nov 15 08:51:26 YG001 systemd[1]: Starting jingfaka-php.service - Jingfaka isolated native PHP 7.0 FPM...
+Nov 15 08:51:27 YG001 php-fpm7.0[590155]: [15-Nov-2026 08:51:27] NOTICE: configuration file /etc/jingfaka/php-fpm.conf test is successful
+Nov 15 08:51:27 YG001 systemd[1]: Started jingfaka-php.service - Jingfaka isolated native PHP 7.0 FPM.
+
+● jingfaka-web.service - Jingfaka isolated native Nginx on port 18080
+     Loaded: loaded (/etc/systemd/system/jingfaka-web.service; enabled; preset: enabled)
+     Active: activating (auto-restart) (Result: exit-code) since Sun 2026-11-15 08:51:33 UTC; 3s ago
+    Process: 590235 ExecStartPre=/opt/jingfaka/bin/nginx -t -p /etc/jingfaka/nginx/ -c nginx.conf (code=exited, status=0/SUCCESS)
+    Process: 590237 ExecStart=/opt/jingfaka/bin/nginx -p /etc/jingfaka/nginx/ -c nginx.conf -g daemon off; (code=exited, status=1/FAILURE)
+   Main PID: 590237 (code=exited, status=1/FAILURE)
+        CPU: 54ms
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/urllib/request.py", line 1344, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "/usr/lib/python3.12/http/client.py", line 1365, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "/usr/lib/python3.12/http/client.py", line 1411, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "/usr/lib/python3.12/http/client.py", line 1360, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "/usr/lib/python3.12/http/client.py", line 1120, in _send_output
+    self.send(msg)
+  File "/usr/lib/python3.12/http/client.py", line 1064, in send
+    self.connect()
+  File "/usr/lib/python3.12/http/client.py", line 1030, in connect
+    self.sock = self._create_connection(
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/socket.py", line 852, in create_connection
+    raise exceptions[0]
+  File "/usr/lib/python3.12/socket.py", line 837, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 111] Connection refused
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/jingfaka/deploy/06-verify.py", line 7, in <module>
+    r=urllib.request.urlopen('http://127.0.0.1:18080'+path,timeout=30);body=r.read();code=r.status;mime=r.headers.get('content-type','')
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 515, in open
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 532, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 1373, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 1347, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [Errno 111] Connection refused>

@@ -1,0 +1,17 @@
+[Unit]
+Description=Jingfaka isolated native PHP 7.0 FPM
+After=network.target jingfaka-db.service
+Requires=jingfaka-db.service
+[Service]
+Type=simple
+RuntimeDirectory=jingfaka-php
+RuntimeDirectoryMode=0755
+ExecStartPre=/usr/sbin/php-fpm7.0 -t --fpm-config /etc/jingfaka/php-fpm.conf
+ExecStart=/usr/sbin/php-fpm7.0 --nodaemonize --fpm-config /etc/jingfaka/php-fpm.conf
+ExecReload=/bin/kill -USR2 $MAINPID
+Restart=on-failure
+RestartSec=5
+MemoryMax=384M
+PrivateTmp=true
+[Install]
+WantedBy=multi-user.target

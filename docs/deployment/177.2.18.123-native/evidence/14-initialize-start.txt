@@ -1,0 +1,4 @@
+Initialized 89 tables; local storage configured; payment channels and automatic payouts disabled.
+Created symlink /etc/systemd/system/multi-user.target.wants/jingfaka-php.service → /etc/systemd/system/jingfaka-php.service.
+Created symlink /etc/systemd/system/multi-user.target.wants/jingfaka-web.service → /etc/systemd/system/jingfaka-web.service.
+Native database initialized and dedicated PHP/Nginx services enabled.

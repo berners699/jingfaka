@@ -1,0 +1,293 @@
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following packages were automatically installed and are no longer required:
+  libintl-perl libintl-xs-perl libmodule-find-perl libmodule-scandeps-perl
+  libproc-processtable-perl libsort-naturally-perl libterm-readkey-perl
+Use 'apt autoremove' to remove them.
+The following additional packages will be installed:
+  libmariadb3 mariadb-common mysql-common php-common php7.0-common php7.0-json
+  php7.0-opcache php7.0-readline
+Suggested packages:
+  php-pear
+The following NEW packages will be installed:
+  libmariadb3 mariadb-client-core mariadb-common mariadb-server-core
+  mysql-common php-common php7.0-bcmath php7.0-cli php7.0-common php7.0-curl
+  php7.0-fpm php7.0-gd php7.0-intl php7.0-json php7.0-mbstring php7.0-mysql
+  php7.0-opcache php7.0-readline php7.0-xml php7.0-zip
+0 upgraded, 20 newly installed, 0 to remove and 129 not upgraded.
+Need to get 14.3 MB of archives.
+After this operation, 80.9 MB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu noble/main amd64 mysql-common all 5.8+1.1.0build1 [6746 B]
+Get:2 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 mariadb-common all 1:10.11.14-0ubuntu0.24.04.1 [28.6 kB]
+Get:3 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libmariadb3 amd64 1:10.11.14-0ubuntu0.24.04.1 [196 kB]
+Get:4 https://ppa.launchpadcontent.net/ondrej/php/ubuntu noble/main amd64 php-common all 2:101~+ubuntu24.04.1+deb.sury.org+1 [14.2 kB]
+Get:5 https://ppa.launchpadcontent.net/ondrej/php/ubuntu noble/main amd64 php7.0-common amd64 7.0.33-92+ubuntu24.04.1+deb.sury.org+1 [574 kB]
+Get:6 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 mariadb-client-core amd64 1:10.11.14-0ubuntu0.24.04.1 [1039 kB]
+Get:7 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 mariadb-server-core amd64 1:10.11.14-0ubuntu0.24.04.1 [8406 kB]
+Get:8 https://ppa.launchpadcontent.net/ondrej/php/ubuntu noble/main amd64 php7.0-bcmath amd64 7.0.33-92+ubuntu24.04.1+deb.sury.org+1 [16.6 kB]
+Get:9 https://ppa.launchpadcontent.net/ondrej/php/ubuntu noble/main amd64 php7.0-json amd64 7.0.33-92+ubuntu24.04.1+deb.sury.org+1 [19.3 kB]
+Get:10 https://ppa.launchpadcontent.net/ondrej/php/ubuntu noble/main amd64 php7.0-opcache amd64 7.0.33-92+ubuntu24.04.1+deb.sury.org+1 [85.6 kB]
+Get:11 https://ppa.launchpadcontent.net/ondrej/php/ubuntu noble/main amd64 php7.0-readline amd64 7.0.33-92+ubuntu24.04.1+deb.sury.org+1 [13.3 kB]
+Get:12 https://ppa.launchpadcontent.net/ondrej/php/ubuntu noble/main amd64 php7.0-cli amd64 7.0.33-92+ubuntu24.04.1+deb.sury.org+1 [1434 kB]
+Get:13 https://ppa.launchpadcontent.net/ondrej/php/ubuntu noble/main amd64 php7.0-curl amd64 7.0.33-92+ubuntu24.04.1+deb.sury.org+1 [30.1 kB]
+Get:14 https://ppa.launchpadcontent.net/ondrej/php/ubuntu noble/main amd64 php7.0-fpm amd64 7.0.33-92+ubuntu24.04.1+deb.sury.org+1 [1439 kB]
+Get:15 https://ppa.launchpadcontent.net/ondrej/php/ubuntu noble/main amd64 php7.0-gd amd64 7.0.33-92+ubuntu24.04.1+deb.sury.org+1 [30.8 kB]
+Get:16 https://ppa.launchpadcontent.net/ondrej/php/ubuntu noble/main amd64 php7.0-intl amd64 7.0.33-92+ubuntu24.04.1+deb.sury.org+1 [139 kB]
+Get:17 https://ppa.launchpadcontent.net/ondrej/php/ubuntu noble/main amd64 php7.0-mbstring amd64 7.0.33-92+ubuntu24.04.1+deb.sury.org+1 [535 kB]
+Get:18 https://ppa.launchpadcontent.net/ondrej/php/ubuntu noble/main amd64 php7.0-mysql amd64 7.0.33-92+ubuntu24.04.1+deb.sury.org+1 [138 kB]
+Get:19 https://ppa.launchpadcontent.net/ondrej/php/ubuntu noble/main amd64 php7.0-xml amd64 7.0.33-92+ubuntu24.04.1+deb.sury.org+1 [130 kB]
+Get:20 https://ppa.launchpadcontent.net/ondrej/php/ubuntu noble/main amd64 php7.0-zip amd64 7.0.33-92+ubuntu24.04.1+deb.sury.org+1 [22.6 kB]
+Fetched 14.3 MB in 26s (555 kB/s)
+Selecting previously unselected package mysql-common.
+(Reading database ...
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 119381 files and directories currently installed.)
+Preparing to unpack .../00-mysql-common_5.8+1.1.0build1_all.deb ...
+Unpacking mysql-common (5.8+1.1.0build1) ...
+Selecting previously unselected package mariadb-common.
+Preparing to unpack .../01-mariadb-common_1%3a10.11.14-0ubuntu0.24.04.1_all.deb ...
+Unpacking mariadb-common (1:10.11.14-0ubuntu0.24.04.1) ...
+Selecting previously unselected package libmariadb3:amd64.
+Preparing to unpack .../02-libmariadb3_1%3a10.11.14-0ubuntu0.24.04.1_amd64.deb ...
+Unpacking libmariadb3:amd64 (1:10.11.14-0ubuntu0.24.04.1) ...
+Selecting previously unselected package mariadb-client-core.
+Preparing to unpack .../03-mariadb-client-core_1%3a10.11.14-0ubuntu0.24.04.1_amd64.deb ...
+Unpacking mariadb-client-core (1:10.11.14-0ubuntu0.24.04.1) ...
+Selecting previously unselected package mariadb-server-core.
+Preparing to unpack .../04-mariadb-server-core_1%3a10.11.14-0ubuntu0.24.04.1_amd64.deb ...
+Unpacking mariadb-server-core (1:10.11.14-0ubuntu0.24.04.1) ...
+Selecting previously unselected package php-common.
+Preparing to unpack .../05-php-common_2%3a101~+ubuntu24.04.1+deb.sury.org+1_all.deb ...
+Unpacking php-common (2:101~+ubuntu24.04.1+deb.sury.org+1) ...
+Selecting previously unselected package php7.0-common.
+Preparing to unpack .../06-php7.0-common_7.0.33-92+ubuntu24.04.1+deb.sury.org+1_amd64.deb ...
+Unpacking php7.0-common (7.0.33-92+ubuntu24.04.1+deb.sury.org+1) ...
+Selecting previously unselected package php7.0-bcmath.
+Preparing to unpack .../07-php7.0-bcmath_7.0.33-92+ubuntu24.04.1+deb.sury.org+1_amd64.deb ...
+Unpacking php7.0-bcmath (7.0.33-92+ubuntu24.04.1+deb.sury.org+1) ...
+Selecting previously unselected package php7.0-json.
+Preparing to unpack .../08-php7.0-json_7.0.33-92+ubuntu24.04.1+deb.sury.org+1_amd64.deb ...
+Unpacking php7.0-json (7.0.33-92+ubuntu24.04.1+deb.sury.org+1) ...
+Selecting previously unselected package php7.0-opcache.
+Preparing to unpack .../09-php7.0-opcache_7.0.33-92+ubuntu24.04.1+deb.sury.org+1_amd64.deb ...
+Unpacking php7.0-opcache (7.0.33-92+ubuntu24.04.1+deb.sury.org+1) ...
+Selecting previously unselected package php7.0-readline.
+Preparing to unpack .../10-php7.0-readline_7.0.33-92+ubuntu24.04.1+deb.sury.org+1_amd64.deb ...
+Unpacking php7.0-readline (7.0.33-92+ubuntu24.04.1+deb.sury.org+1) ...
+Selecting previously unselected package php7.0-cli.
+Preparing to unpack .../11-php7.0-cli_7.0.33-92+ubuntu24.04.1+deb.sury.org+1_amd64.deb ...
+Unpacking php7.0-cli (7.0.33-92+ubuntu24.04.1+deb.sury.org+1) ...
+Selecting previously unselected package php7.0-curl.
+Preparing to unpack .../12-php7.0-curl_7.0.33-92+ubuntu24.04.1+deb.sury.org+1_amd64.deb ...
+Unpacking php7.0-curl (7.0.33-92+ubuntu24.04.1+deb.sury.org+1) ...
+Selecting previously unselected package php7.0-fpm.
+Preparing to unpack .../13-php7.0-fpm_7.0.33-92+ubuntu24.04.1+deb.sury.org+1_amd64.deb ...
+Unpacking php7.0-fpm (7.0.33-92+ubuntu24.04.1+deb.sury.org+1) ...
+Selecting previously unselected package php7.0-gd.
+Preparing to unpack .../14-php7.0-gd_7.0.33-92+ubuntu24.04.1+deb.sury.org+1_amd64.deb ...
+Unpacking php7.0-gd (7.0.33-92+ubuntu24.04.1+deb.sury.org+1) ...
+Selecting previously unselected package php7.0-intl.
+Preparing to unpack .../15-php7.0-intl_7.0.33-92+ubuntu24.04.1+deb.sury.org+1_amd64.deb ...
+Unpacking php7.0-intl (7.0.33-92+ubuntu24.04.1+deb.sury.org+1) ...
+Selecting previously unselected package php7.0-mbstring.
+Preparing to unpack .../16-php7.0-mbstring_7.0.33-92+ubuntu24.04.1+deb.sury.org+1_amd64.deb ...
+Unpacking php7.0-mbstring (7.0.33-92+ubuntu24.04.1+deb.sury.org+1) ...
+Selecting previously unselected package php7.0-mysql.
+Preparing to unpack .../17-php7.0-mysql_7.0.33-92+ubuntu24.04.1+deb.sury.org+1_amd64.deb ...
+Unpacking php7.0-mysql (7.0.33-92+ubuntu24.04.1+deb.sury.org+1) ...
+Selecting previously unselected package php7.0-xml.
+Preparing to unpack .../18-php7.0-xml_7.0.33-92+ubuntu24.04.1+deb.sury.org+1_amd64.deb ...
+Unpacking php7.0-xml (7.0.33-92+ubuntu24.04.1+deb.sury.org+1) ...
+Selecting previously unselected package php7.0-zip.
+Preparing to unpack .../19-php7.0-zip_7.0.33-92+ubuntu24.04.1+deb.sury.org+1_amd64.deb ...
+Unpacking php7.0-zip (7.0.33-92+ubuntu24.04.1+deb.sury.org+1) ...
+Setting up php-common (2:101~+ubuntu24.04.1+deb.sury.org+1) ...
+Created symlink /etc/systemd/system/timers.target.wants/phpsessionclean.timer → /usr/lib/systemd/system/phpsessionclean.timer.
+
+Setting up mysql-common (5.8+1.1.0build1) ...
+update-alternatives: using /etc/mysql/my.cnf.fallback to provide /etc/mysql/my.cnf (my.cnf) in auto mode
+Setting up php7.0-common (7.0.33-92+ubuntu24.04.1+deb.sury.org+1) ...
+
+Creating config file /etc/php/7.0/mods-available/calendar.ini with new version
+
+Creating config file /etc/php/7.0/mods-available/ctype.ini with new version
+
+Creating config file /etc/php/7.0/mods-available/exif.ini with new version
+
+Creating config file /etc/php/7.0/mods-available/fileinfo.ini with new version
+
+Creating config file /etc/php/7.0/mods-available/ftp.ini with new version
+
+Creating config file /etc/php/7.0/mods-available/gettext.ini with new version
+
+Creating config file /etc/php/7.0/mods-available/iconv.ini with new version
+
+Creating config file /etc/php/7.0/mods-available/pdo.ini with new version
+
+Creating config file /etc/php/7.0/mods-available/phar.ini with new version
+
+Creating config file /etc/php/7.0/mods-available/posix.ini with new version
+
+Creating config file /etc/php/7.0/mods-available/shmop.ini with new version
+
+Creating config file /etc/php/7.0/mods-available/sockets.ini with new version
+
+Creating config file /etc/php/7.0/mods-available/sysvmsg.ini with new version
+
+Creating config file /etc/php/7.0/mods-available/sysvsem.ini with new version
+
+Creating config file /etc/php/7.0/mods-available/sysvshm.ini with new version
+
+Creating config file /etc/php/7.0/mods-available/tokenizer.ini with new version
+Setting up php7.0-mbstring (7.0.33-92+ubuntu24.04.1+deb.sury.org+1) ...
+
+Creating config file /etc/php/7.0/mods-available/mbstring.ini with new version
+Setting up php7.0-gd (7.0.33-92+ubuntu24.04.1+deb.sury.org+1) ...
+
+Creating config file /etc/php/7.0/mods-available/gd.ini with new version
+Setting up php7.0-readline (7.0.33-92+ubuntu24.04.1+deb.sury.org+1) ...
+
+Creating config file /etc/php/7.0/mods-available/readline.ini with new version
+Setting up php7.0-curl (7.0.33-92+ubuntu24.04.1+deb.sury.org+1) ...
+
+Creating config file /etc/php/7.0/mods-available/curl.ini with new version
+Setting up mariadb-common (1:10.11.14-0ubuntu0.24.04.1) ...
+update-alternatives: using /etc/mysql/mariadb.cnf to provide /etc/mysql/my.cnf (my.cnf) in auto mode
+Setting up php7.0-intl (7.0.33-92+ubuntu24.04.1+deb.sury.org+1) ...
+
+Creating config file /etc/php/7.0/mods-available/intl.ini with new version
+Setting up php7.0-json (7.0.33-92+ubuntu24.04.1+deb.sury.org+1) ...
+
+Creating config file /etc/php/7.0/mods-available/json.ini with new version
+Setting up php7.0-zip (7.0.33-92+ubuntu24.04.1+deb.sury.org+1) ...
+
+Creating config file /etc/php/7.0/mods-available/zip.ini with new version
+Setting up libmariadb3:amd64 (1:10.11.14-0ubuntu0.24.04.1) ...
+Setting up php7.0-xml (7.0.33-92+ubuntu24.04.1+deb.sury.org+1) ...
+
+Creating config file /etc/php/7.0/mods-available/dom.ini with new version
+
+Creating config file /etc/php/7.0/mods-available/simplexml.ini with new version
+
+Creating config file /etc/php/7.0/mods-available/wddx.ini with new version
+
+Creating config file /etc/php/7.0/mods-available/xml.ini with new version
+
+Creating config file /etc/php/7.0/mods-available/xmlreader.ini with new version
+
+Creating config file /etc/php/7.0/mods-available/xmlwriter.ini with new version
+
+Creating config file /etc/php/7.0/mods-available/xsl.ini with new version
+Setting up php7.0-mysql (7.0.33-92+ubuntu24.04.1+deb.sury.org+1) ...
+
+Creating config file /etc/php/7.0/mods-available/mysqlnd.ini with new version
+
+Creating config file /etc/php/7.0/mods-available/mysqli.ini with new version
+
+Creating config file /etc/php/7.0/mods-available/pdo_mysql.ini with new version
+Setting up php7.0-bcmath (7.0.33-92+ubuntu24.04.1+deb.sury.org+1) ...
+
+Creating config file /etc/php/7.0/mods-available/bcmath.ini with new version
+Setting up mariadb-server-core (1:10.11.14-0ubuntu0.24.04.1) ...
+Setting up php7.0-opcache (7.0.33-92+ubuntu24.04.1+deb.sury.org+1) ...
+
+Creating config file /etc/php/7.0/mods-available/opcache.ini with new version
+Setting up php7.0-cli (7.0.33-92+ubuntu24.04.1+deb.sury.org+1) ...
+update-alternatives: using /usr/bin/php7.0 to provide /usr/bin/php (php) in auto mode
+update-alternatives: using /usr/bin/phar7.0 to provide /usr/bin/phar (phar) in auto mode
+update-alternatives: using /usr/bin/phar.phar7.0 to provide /usr/bin/phar.phar (phar.phar) in auto mode
+
+Creating config file /etc/php/7.0/cli/php.ini with new version
+Setting up mariadb-client-core (1:10.11.14-0ubuntu0.24.04.1) ...
+Setting up php7.0-fpm (7.0.33-92+ubuntu24.04.1+deb.sury.org+1) ...
+
+Creating config file /etc/php/7.0/fpm/php.ini with new version
+Created symlink /etc/systemd/system/multi-user.target.wants/php7.0-fpm.service → /usr/lib/systemd/system/php7.0-fpm.service.
+
+Processing triggers for man-db (2.12.0-4build2) ...
+Processing triggers for libc-bin (2.39-0ubuntu8.12) ...
+Processing triggers for php7.0-cli (7.0.33-92+ubuntu24.04.1+deb.sury.org+1) ...
+Processing triggers for php7.0-fpm (7.0.33-92+ubuntu24.04.1+deb.sury.org+1) ...
+Synchronizing state of php7.0-fpm.service with SysV service script with /usr/lib/systemd/systemd-sysv-install.
+Executing: /usr/lib/systemd/systemd-sysv-install disable php7.0-fpm
+Removed "/etc/systemd/system/multi-user.target.wants/php7.0-fpm.service".
+PHP 7.0.33-92+ubuntu24.04.1+deb.sury.org+1 (cli) (built: Oct 21 2026 14:14:22) ( NTS )
+Copyright (c) 1997-2017 The PHP Group
+Zend Engine v3.0.0, Copyright (c) 1998-2017 Zend Technologies
+    with Zend OPcache v7.0.33-92+ubuntu24.04.1+deb.sury.org+1, Copyright (c) 1999-2017, by Zend Technologies
+[PHP Modules]
+bcmath
+calendar
+Core
+ctype
+curl
+date
+dom
+exif
+fileinfo
+filter
+ftp
+gd
+gettext
+hash
+iconv
+intl
+json
+libxml
+mbstring
+mysqli
+mysqlnd
+openssl
+pcntl
+pcre
+PDO
+pdo_mysql
+Phar
+posix
+readline
+Reflection
+session
+shmop
+SimpleXML
+sockets
+SPL
+standard
+sysvmsg
+sysvsem
+sysvshm
+tokenizer
+wddx
+xml
+xmlreader
+xmlwriter
+xsl
+Zend OPcache
+zip
+zlib
+
+[Zend Modules]
+Zend OPcache
+
+/usr/sbin/mariadbd  Ver 10.11.14-MariaDB-0ubuntu0.24.04.1 for debian-linux-gnu on x86_64 (Ubuntu 24.04)
+/usr/bin/mariadb-install-db
+/usr/bin/mariadb

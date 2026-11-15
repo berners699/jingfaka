@@ -1,0 +1,38 @@
+name: jingfaka-dev
+services:
+  db:
+    image: mysql:5.7.44
+    platform: linux/amd64
+    env_file: .local/dev.env
+    command: ["--character-set-server=utf8", "--collation-server=utf8_general_ci"]
+    volumes:
+      - db-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "MYSQL_PWD=$$MYSQL_PASSWORD mysql -h 127.0.0.1 -u$$MYSQL_USER $$MYSQL_DATABASE -e 'SELECT 1' >/dev/null 2>&1"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+  web:
+    build:
+      context: .
+      dockerfile: docker/dev/Dockerfile
+    platform: linux/amd64
+    env_file: .local/dev.env
+    ports:
+      - "127.0.0.1:8080:80"
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - .:/var/www/html:ro
+      - ./docker/dev/database.php:/var/www/html/application/database.php:ro
+      - ./.local/cloud.php:/var/www/html/application/extra/cloud.php:ro
+      - ./.local/install:/var/www/html/public/install:ro
+      - ./public/install/data/db.sql:/opt/bootstrap/db.sql:ro
+      - runtime-data:/var/www/html/runtime
+      - vendor-data:/var/www/html/vendor
+    working_dir: /var/www/html/public
+volumes:
+  db-data:
+  runtime-data:
+  vendor-data:

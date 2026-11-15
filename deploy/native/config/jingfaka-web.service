@@ -1,0 +1,20 @@
+[Unit]
+Description=Jingfaka isolated native Nginx on port 18080
+After=network.target jingfaka-php.service
+Requires=jingfaka-php.service
+[Service]
+Type=simple
+User=jingfaka
+Group=jingfaka
+RuntimeDirectory=jingfaka-web
+RuntimeDirectoryMode=0755
+ExecStartPre=/opt/jingfaka/bin/nginx -e /var/log/jingfaka/nginx-error.log -t -p /etc/jingfaka/nginx/ -c nginx.conf
+ExecStart=/opt/jingfaka/bin/nginx -e /var/log/jingfaka/nginx-error.log -p /etc/jingfaka/nginx/ -c nginx.conf -g "daemon off;"
+ExecReload=/bin/kill -HUP $MAINPID
+Restart=on-failure
+RestartSec=5
+MemoryMax=128M
+NoNewPrivileges=true
+PrivateTmp=true
+[Install]
+WantedBy=multi-user.target

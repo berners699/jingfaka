@@ -1,0 +1,1 @@
+First attempt: expected historical PPA key fingerprint; current Launchpad API returned a different fingerprint. Script stopped before writing source configuration. No installation occurred.

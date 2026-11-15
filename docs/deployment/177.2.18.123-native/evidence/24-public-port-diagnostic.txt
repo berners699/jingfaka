@@ -1,0 +1,197 @@
+Status: active
+
+     To                         Action      From
+     --                         ------      ----
+[ 1] 20/tcp                     ALLOW IN    Anywhere
+[ 2] 21/tcp                     ALLOW IN    Anywhere
+[ 3] 22/tcp                     ALLOW IN    Anywhere
+[ 4] 80/tcp                     ALLOW IN    Anywhere
+[ 5] 443/tcp                    ALLOW IN    Anywhere
+[ 6] 888/tcp                    ALLOW IN    Anywhere
+[ 7] 8888/tcp                   ALLOW IN    Anywhere
+[ 8] 34806/tcp                  ALLOW IN    Anywhere
+[ 9] 39000:40000/tcp            ALLOW IN    Anywhere
+[10] 8080/tcp                   ALLOW IN    Anywhere                   # Orion USDT gateway
+[11] 18080/tcp                  ALLOW IN    Anywhere                   # Jingfaka native isolated web
+[12] 20/tcp (v6)                ALLOW IN    Anywhere (v6)
+[13] 21/tcp (v6)                ALLOW IN    Anywhere (v6)
+[14] 22/tcp (v6)                ALLOW IN    Anywhere (v6)
+[15] 80/tcp (v6)                ALLOW IN    Anywhere (v6)
+[16] 443/tcp (v6)               ALLOW IN    Anywhere (v6)
+[17] 888/tcp (v6)               ALLOW IN    Anywhere (v6)
+[18] 8888/tcp (v6)              ALLOW IN    Anywhere (v6)
+[19] 34806/tcp (v6)             ALLOW IN    Anywhere (v6)
+[20] 39000:40000/tcp (v6)       ALLOW IN    Anywhere (v6)
+[21] 8080/tcp (v6)              ALLOW IN    Anywhere (v6)              # Orion USDT gateway
+[22] 18080/tcp (v6)             ALLOW IN    Anywhere (v6)              # Jingfaka native isolated web
+
+-P INPUT DROP
+-P FORWARD DROP
+-P OUTPUT ACCEPT
+-N DOCKER
+-N DOCKER-BRIDGE
+-N DOCKER-CT
+-N DOCKER-FORWARD
+-N DOCKER-INTERNAL
+-N DOCKER-USER
+-N IN_BT
+-N IN_BT_Country
+-N IN_BT_ip
+-N IN_BT_log
+-N IN_BT_user_ip
+-N IN_BT_user_port
+-N OUT_BT
+-N OUT_BT_user_ip
+-N OUT_BT_user_port
+-N ufw-after-forward
+-N ufw-after-input
+-N ufw-after-logging-forward
+-N ufw-after-logging-input
+-N ufw-after-logging-output
+-N ufw-after-output
+-N ufw-before-forward
+-N ufw-before-input
+-N ufw-before-logging-forward
+-N ufw-before-logging-input
+-N ufw-before-logging-output
+-N ufw-before-output
+-N ufw-logging-allow
+-N ufw-logging-deny
+-N ufw-not-local
+-N ufw-reject-forward
+-N ufw-reject-input
+-N ufw-reject-output
+-N ufw-skip-to-policy-forward
+-N ufw-skip-to-policy-input
+-N ufw-skip-to-policy-output
+-N ufw-track-forward
+-N ufw-track-input
+-N ufw-track-output
+-N ufw-user-forward
+-N ufw-user-input
+-N ufw-user-limit
+-N ufw-user-limit-accept
+-N ufw-user-logging-forward
+-N ufw-user-logging-input
+-N ufw-user-logging-output
+-N ufw-user-output
+-A INPUT -j IN_BT
+-A INPUT -j ufw-before-logging-input
+-A INPUT -j ufw-before-input
+-A INPUT -j ufw-after-input
+-A INPUT -j ufw-after-logging-input
+-A INPUT -j ufw-reject-input
+-A INPUT -j ufw-track-input
+-A FORWARD -j DOCKER-USER
+-A FORWARD -j DOCKER-FORWARD
+-A FORWARD -j ufw-before-logging-forward
+-A FORWARD -j ufw-before-forward
+-A FORWARD -j ufw-after-forward
+-A FORWARD -j ufw-after-logging-forward
+-A FORWARD -j ufw-reject-forward
+-A FORWARD -j ufw-track-forward
+-A OUTPUT -j OUT_BT
+-A OUTPUT -j ufw-before-logging-output
+-A OUTPUT -j ufw-before-output
+-A OUTPUT -j ufw-after-output
+-A OUTPUT -j ufw-after-logging-output
+-A OUTPUT -j ufw-reject-output
+-A OUTPUT -j ufw-track-output
+-A DOCKER -d 172.30.18.5/32 ! -i br-b4cbd857ad65 -o br-b4cbd857ad65 -p tcp -m tcp --dport 3000 -j ACCEPT
+-A DOCKER -d 172.30.18.2/32 ! -i br-b4cbd857ad65 -o br-b4cbd857ad65 -p tcp -m tcp --dport 8083 -j ACCEPT
+-A DOCKER -d 172.30.18.3/32 ! -i br-b4cbd857ad65 -o br-b4cbd857ad65 -p tcp -m tcp --dport 8080 -j ACCEPT
+-A DOCKER ! -i br-b4cbd857ad65 -o br-b4cbd857ad65 -j DROP
+-A DOCKER ! -i br-de31fa5033f5 -o br-de31fa5033f5 -j DROP
+-A DOCKER ! -i docker0 -o docker0 -j DROP
+-A DOCKER-BRIDGE -o br-b4cbd857ad65 -j DOCKER
+-A DOCKER-BRIDGE -o br-de31fa5033f5 -j DOCKER
+-A DOCKER-BRIDGE -o docker0 -j DOCKER
+-A DOCKER-CT -o br-b4cbd857ad65 -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT
+-A DOCKER-CT -o br-de31fa5033f5 -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT
+-A DOCKER-CT -o docker0 -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT
+-A DOCKER-FORWARD -j DOCKER-CT
+-A DOCKER-FORWARD -j DOCKER-INTERNAL
+-A DOCKER-FORWARD -j DOCKER-BRIDGE
+-A DOCKER-FORWARD -i br-b4cbd857ad65 -j ACCEPT
+-A DOCKER-FORWARD -i br-de31fa5033f5 -j ACCEPT
+-A DOCKER-FORWARD -i docker0 -j ACCEPT
+-A IN_BT -j IN_BT_log
+-A IN_BT -j IN_BT_user_ip
+-A IN_BT -j IN_BT_ip
+-A IN_BT -j IN_BT_user_port
+-A IN_BT_ip -j IN_BT_Country
+-A IN_BT_user_ip -m set --match-set in_bt_user_drop_ipset src -j DROP
+-A IN_BT_user_ip -m set --match-set in_bt_user_accept_ipset src -j ACCEPT
+-A OUT_BT -j OUT_BT_user_ip
+-A OUT_BT -j OUT_BT_user_port
+-A OUT_BT_user_ip -m set --match-set out_bt_user_drop_ipset dst -j DROP
+-A OUT_BT_user_ip -m set --match-set out_bt_user_accept_ipset dst -j ACCEPT
+-A ufw-after-input -p udp -m udp --dport 137 -j ufw-skip-to-policy-input
+-A ufw-after-input -p udp -m udp --dport 138 -j ufw-skip-to-policy-input
+-A ufw-after-input -p tcp -m tcp --dport 139 -j ufw-skip-to-policy-input
+-A ufw-after-input -p tcp -m tcp --dport 445 -j ufw-skip-to-policy-input
+-A ufw-after-input -p udp -m udp --dport 67 -j ufw-skip-to-policy-input
+-A ufw-after-input -p udp -m udp --dport 68 -j ufw-skip-to-policy-input
+-A ufw-after-input -m addrtype --dst-type BROADCAST -j ufw-skip-to-policy-input
+-A ufw-after-logging-forward -m limit --limit 3/min --limit-burst 10 -j LOG --log-prefix "[UFW BLOCK] "
+-A ufw-after-logging-input -m limit --limit 3/min --limit-burst 10 -j LOG --log-prefix "[UFW BLOCK] "
+-A ufw-before-forward -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT
+-A ufw-before-forward -p icmp -m icmp --icmp-type 3 -j ACCEPT
+-A ufw-before-forward -p icmp -m icmp --icmp-type 11 -j ACCEPT
+-A ufw-before-forward -p icmp -m icmp --icmp-type 12 -j ACCEPT
+-A ufw-before-forward -p icmp -m icmp --icmp-type 8 -j ACCEPT
+-A ufw-before-forward -j ufw-user-forward
+-A ufw-before-input -i lo -j ACCEPT
+-A ufw-before-input -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT
+-A ufw-before-input -m conntrack --ctstate INVALID -j ufw-logging-deny
+-A ufw-before-input -m conntrack --ctstate INVALID -j DROP
+-A ufw-before-input -p icmp -m icmp --icmp-type 3 -j ACCEPT
+-A ufw-before-input -p icmp -m icmp --icmp-type 11 -j ACCEPT
+-A ufw-before-input -p icmp -m icmp --icmp-type 12 -j ACCEPT
+-A ufw-before-input -p icmp -m icmp --icmp-type 8 -j ACCEPT
+-A ufw-before-input -p udp -m udp --sport 67 --dport 68 -j ACCEPT
+-A ufw-before-input -j ufw-not-local
+-A ufw-before-input -d 224.0.0.251/32 -p udp -m udp --dport 5353 -j ACCEPT
+-A ufw-before-input -d 239.255.255.250/32 -p udp -m udp --dport 1900 -j ACCEPT
+-A ufw-before-input -j ufw-user-input
+-A ufw-before-output -o lo -j ACCEPT
+-A ufw-before-output -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT
+-A ufw-before-output -j ufw-user-output
+-A ufw-logging-allow -m limit --limit 3/min --limit-burst 10 -j LOG --log-prefix "[UFW ALLOW] "
+-A ufw-logging-deny -m conntrack --ctstate INVALID -m limit --limit 3/min --limit-burst 10 -j RETURN
+-A ufw-logging-deny -m limit --limit 3/min --limit-burst 10 -j LOG --log-prefix "[UFW BLOCK] "
+-A ufw-not-local -m addrtype --dst-type LOCAL -j RETURN
+-A ufw-not-local -m addrtype --dst-type MULTICAST -j RETURN
+-A ufw-not-local -m addrtype --dst-type BROADCAST -j RETURN
+-A ufw-not-local -m limit --limit 3/min --limit-burst 10 -j ufw-logging-deny
+-A ufw-not-local -j DROP
+-A ufw-skip-to-policy-forward -j DROP
+-A ufw-skip-to-policy-input -j DROP
+-A ufw-skip-to-policy-output -j ACCEPT
+-A ufw-track-output -p tcp -m conntrack --ctstate NEW -j ACCEPT
+-A ufw-track-output -p udp -m conntrack --ctstate NEW -j ACCEPT
+-A ufw-user-input -p tcp -m tcp --dport 20 -j ACCEPT
+-A ufw-user-input -p tcp -m tcp --dport 21 -j ACCEPT
+-A ufw-user-input -p tcp -m tcp --dport 22 -j ACCEPT
+-A ufw-user-input -p tcp -m tcp --dport 80 -j ACCEPT
+-A ufw-user-input -p tcp -m tcp --dport 443 -j ACCEPT
+-A ufw-user-input -p tcp -m tcp --dport 888 -j ACCEPT
+-A ufw-user-input -p tcp -m tcp --dport 8888 -j ACCEPT
+-A ufw-user-input -p tcp -m tcp --dport 34806 -j ACCEPT
+-A ufw-user-input -p tcp -m multiport --dports 39000:40000 -j ACCEPT
+-A ufw-user-input -p tcp -m tcp --dport 8080 -j ACCEPT
+-A ufw-user-input -p tcp -m tcp --dport 18080 -j ACCEPT
+-A ufw-user-limit -m limit --limit 3/min -j LOG --log-prefix "[UFW LIMIT BLOCK] "
+-A ufw-user-limit -j REJECT --reject-with icmp-port-unreachable
+-A ufw-user-limit-accept -j ACCEPT
+LISTEN 0      511          0.0.0.0:18080      0.0.0.0:*    users:(("nginx",pid=591154,fd=6),("nginx",pid=591152,fd=6))
+self-public-ip=200
+127.0.0.1 - - [15/Nov/2026:08:55:29 +0000] "GET /login HTTP/1.1" 200 8495 "-" "Python-urllib/3.12"
+127.0.0.1 - - [15/Nov/2026:08:55:29 +0000] "GET /admin/login/verifycode HTTP/1.1" 200 1685 "-" "Python-urllib/3.12"
+127.0.0.1 - - [15/Nov/2026:08:55:29 +0000] "GET /static/plugs/jquery/jquery.min.js HTTP/1.1" 200 95957 "-" "Python-urllib/3.12"
+127.0.0.1 - - [15/Nov/2026:08:55:29 +0000] "GET /install/index.php HTTP/1.1" 404 146 "-" "Python-urllib/3.12"
+127.0.0.1 - - [15/Nov/2026:08:55:29 +0000] "GET /install/step_1.php HTTP/1.1" 404 146 "-" "Python-urllib/3.12"
+127.0.0.1 - - [15/Nov/2026:08:55:29 +0000] "GET /.env HTTP/1.1" 403 146 "-" "Python-urllib/3.12"
+127.0.0.1 - - [15/Nov/2026:08:55:29 +0000] "GET /application/database.php HTTP/1.1" 404 146 "-" "Python-urllib/3.12"
+177.2.18.123 - - [15/Nov/2026:08:58:34 +0000] "GET / HTTP/1.1" 200 33649 "-" "curl/8.5.0"
+1

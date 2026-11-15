@@ -1,0 +1,106 @@
+uid=0(root) gid=0(root) groups=0(root)
+PRETTY_NAME="Ubuntu 24.04 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+x86_64
+ 08:34:54 up 22:47,  1 user,  load average: 0.12, 0.10, 0.10
+               total        used        free      shared  buff/cache   available
+Mem:           1.9Gi       1.1Gi        86Mi        11Mi       977Mi       885Mi
+Swap:          1.0Gi          0B       1.0Gi
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1        48G  8.2G   40G  18% /
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      511          0.0.0.0:888        0.0.0.0:*    users:(("nginx",pid=931,fd=8),("nginx",pid=930,fd=8),("nginx",pid=929,fd=8))
+LISTEN 0      100          0.0.0.0:34806      0.0.0.0:*    users:(("BT-Panel",pid=1240,fd=6))
+LISTEN 0      4096       127.0.0.1:8881       0.0.0.0:*    users:(("docker-proxy",pid=1549,fd=8))
+LISTEN 0      511          0.0.0.0:8080       0.0.0.0:*    users:(("nginx",pid=931,fd=9),("nginx",pid=930,fd=9),("nginx",pid=929,fd=9))
+LISTEN 0      4096       127.0.0.1:3000       0.0.0.0:*    users:(("docker-proxy",pid=1608,fd=8))
+LISTEN 0      4096       127.0.0.1:8083       0.0.0.0:*    users:(("docker-proxy",pid=1583,fd=8))
+LISTEN 0      4096      127.0.0.54:53         0.0.0.0:*    users:(("systemd-resolve",pid=537,fd=17))
+LISTEN 0      511          0.0.0.0:80         0.0.0.0:*    users:(("nginx",pid=931,fd=10),("nginx",pid=930,fd=10),("nginx",pid=929,fd=10))
+LISTEN 0      4096         0.0.0.0:22         0.0.0.0:*    users:(("sshd",pid=568663,fd=3),("systemd",pid=1,fd=94))
+LISTEN 0      4096   127.0.0.53%lo:53         0.0.0.0:*    users:(("systemd-resolve",pid=537,fd=15))
+LISTEN 0      4096            [::]:22            [::]:*    users:(("sshd",pid=568663,fd=4),("systemd",pid=1,fd=95))
+  UNIT                        LOAD   ACTIVE SUB     DESCRIPTION
+  atd.service                 loaded active running Deferred execution scheduler
+  BT-FirewallServices.service loaded active running Firewall and System Event Listener Service
+  bt.service                  loaded active running LSB: starts bt
+  containerd.service          loaded active running containerd container runtime
+  cron.service                loaded active running Regular background program processing daemon
+  dbus.service                loaded active running D-Bus System Message Bus
+  docker.service              loaded active running Docker Application Container Engine
+  fwupd.service               loaded active running Firmware update daemon
+  getty@tty1.service          loaded active running Getty on tty1
+  ModemManager.service        loaded active running Modem Manager
+  multipathd.service          loaded active running Device-Mapper Multipath Device Controller
+  nginx.service               loaded active running nginx - high performance web server (BT Panel)
+  polkit.service              loaded active running Authorization Manager
+  qemu-guest-agent.service    loaded active running QEMU Guest Agent
+  rsyslog.service             loaded active running System Logging Service
+  serial-getty@ttyS0.service  loaded active running Serial Getty on ttyS0
+  site_total.service          loaded active running Site Total Service
+  ssh.service                 loaded active running OpenBSD Secure Shell server
+  systemd-journald.service    loaded active running Journal Service
+  systemd-logind.service      loaded active running User Login Management
+  systemd-networkd.service    loaded active running Network Configuration
+  systemd-resolved.service    loaded active running Network Name Resolution
+  systemd-timesyncd.service   loaded active running Network Time Synchronization
+  systemd-udevd.service       loaded active running Rule-based Manager for Device Events and Files
+  udisks2.service             loaded active running Disk Manager
+  unattended-upgrades.service loaded active running Unattended Upgrades Shutdown
+  user@0.service              loaded active running User Manager for UID 0
+
+Legend: LOAD   → Reflects whether the unit definition was properly loaded.
+        ACTIVE → The high-level unit activation state, i.e. generalization of SUB.
+        SUB    → The low-level unit activation state, values depend on unit type.
+
+27 loaded units listed.
+/opt:
+total 530156
+drwxr-xr-x  6 root root       4096 Nov 14 15:43 .
+drwxr-xr-x 25 root root       4096 Nov 14 09:47 ..
+drwx--x--x  4 root root       4096 Nov 12 18:54 containerd
+drwx------  4  501 staff      4096 Nov 13 04:56 orion-cloud
+drwx------  2 root root       4096 Nov 14 15:43 orion-diagnostics
+drwx------  3 root root       4096 Nov 13 04:56 orion-web-release-dsCFUMCK
+-rwxr-xr-x  1 root root  465657450 Nov 12 20:10 upload-rtbGGV24.tar.gz
+-rwxr-xr-x  1 root root         89 Nov 12 19:54 upload-rtbGGV24.tar.gz.sha256
+-rwxr-xr-x  1 root root   77179416 Nov 13 04:42 web-update-dsCFUMCK.tar.gz
+-rwxr-xr-x  1 root root         93 Nov 13 04:39 web-update-dsCFUMCK.tar.gz.sha256
+
+/srv:
+total 8
+drwxr-xr-x  2 root root 4096 Apr 23  2024 .
+drwxr-xr-x 25 root root 4096 Nov 14 09:47 ..
+
+/www/server:
+total 72
+drwxr-xr-x 17 root root 4096 Nov 13 21:24 .
+drwxr-xr-x  8 root root 4096 Nov 13 02:07 ..
+drwxr-xr-x  2 root root 4096 Nov 13 21:24 ai_project
+drwxr-xr-x  2 root root 4096 Nov 12 18:22 bt_tomcat_web
+drwxr-xr-x  2 www  www  4096 Nov 12 18:22 fastcgi_cache
+drwxr-xr-x  3 root root 4096 Nov 12 18:22 go_project
+-rw-r--r--  1 root root   17 Nov 12 18:49 lib.pl
+drwxr-xr-x  3 root root 4096 Nov 12 20:44 net_project
+drwxr-xr-x 13 root root 4096 Nov 12 18:51 nginx
+drwxr-xr-x  3 root root 4096 Nov 12 18:22 nodejs
+drwxr-xr-x  3 root root 4096 Nov 12 18:22 other_project
+drwxr-xr-x 18 root root 4096 Nov 14 09:47 panel
+drwxr-xr-x  2 root root 4096 Nov 12 18:40 php
+drwxr-xr-x  3 root root 4096 Nov 13 02:20 proxy_project
+drwxr-xr-x  4 root root 4096 Nov 12 20:44 pyporject_evn
+drwxr-xr-x  5 root root 4096 Nov 12 20:44 python_project
+drwxr-xr-x  4 root root 4096 Nov 12 19:15 site_total
+drwxr-xr-x  2 root root 4096 Nov 12 18:22 stop
+/usr/bin/nginx

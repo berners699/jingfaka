@@ -1,0 +1,18 @@
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following packages were automatically installed and are no longer required:
+  libintl-perl libintl-xs-perl libmodule-find-perl libmodule-scandeps-perl
+  libproc-processtable-perl libsort-naturally-perl
+Use 'apt autoremove' to remove them.
+The following additional packages will be installed:
+  libconfig-inifiles-perl
+Recommended packages:
+  libdbd-mariadb-perl | libdbd-mysql-perl libdbi-perl
+The following NEW packages will be installed:
+  libconfig-inifiles-perl mariadb-client
+0 upgraded, 2 newly installed, 0 to remove and 129 not upgraded.
+Inst libconfig-inifiles-perl (3.000003-2ubuntu0.1 Ubuntu:24.04/noble-updates, Ubuntu:24.04/noble-security [all])
+Inst mariadb-client (1:10.11.14-0ubuntu0.24.04.1 Ubuntu:24.04/noble-updates [amd64])
+Conf libconfig-inifiles-perl (3.000003-2ubuntu0.1 Ubuntu:24.04/noble-updates, Ubuntu:24.04/noble-security [all])
+Conf mariadb-client (1:10.11.14-0ubuntu0.24.04.1 Ubuntu:24.04/noble-updates [amd64])

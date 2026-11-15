@@ -1,0 +1,10 @@
+Date: 2026-11-15 (Asia/Dubai)
+Target: 177.2.18.123:22
+Existing SSH alias: YG001
+Configured user: root
+Host verification: StrictHostKeyChecking=yes; target already in local known_hosts
+Command: ssh -o BatchMode=yes -o ConnectTimeout=10 -o StrictHostKeyChecking=yes root@177.2.18.123 'id; cat /etc/os-release; uname -m; uptime'
+Exit code: 255
+Result: root@177.2.18.123: Permission denied (publickey,password).
+Remote mutations: none
+Credentials/private keys included in this evidence: none

@@ -1,0 +1,79 @@
+[
+  {
+    "check": "home",
+    "status": 500,
+    "expected": 200,
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 7332,
+    "pass": false
+  },
+  {
+    "check": "admin",
+    "status": 500,
+    "expected": 200,
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 7332,
+    "pass": false
+  },
+  {
+    "check": "merchant-login",
+    "status": 500,
+    "expected": 200,
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 7332,
+    "pass": false
+  },
+  {
+    "check": "captcha",
+    "status": 500,
+    "expected": 200,
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 7332,
+    "pass": false
+  },
+  {
+    "check": "static",
+    "status": 200,
+    "expected": 200,
+    "content_type": "application/javascript",
+    "bytes": 95957,
+    "pass": true
+  },
+  {
+    "check": "installer",
+    "status": 404,
+    "expected": 404,
+    "content_type": "text/html",
+    "bytes": 146,
+    "pass": true
+  },
+  {
+    "check": "arbitrary-php",
+    "status": 404,
+    "expected": 404,
+    "content_type": "text/html",
+    "bytes": 146,
+    "pass": true
+  },
+  {
+    "check": "hidden-file",
+    "status": 403,
+    "expected": 403,
+    "content_type": "text/html",
+    "bytes": 146,
+    "pass": true
+  },
+  {
+    "check": "non-public-source",
+    "status": 404,
+    "expected": 404,
+    "content_type": "text/html",
+    "bytes": 146,
+    "pass": true
+  }
+]
+Traceback (most recent call last):
+  File "/opt/jingfaka/deploy/06-verify.py", line 13, in <module>
+    assert all(c['pass'] for c in checks),'HTTP verification failed'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: HTTP verification failed

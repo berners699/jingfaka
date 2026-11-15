@@ -1,0 +1,25 @@
+All settings correct for using Composer
+Downloading...
+
+Composer (version 1.10.27) successfully installed to: /opt/jingfaka/bin/composer-1.10.27.phar
+Use it: php /opt/jingfaka/bin/composer-1.10.27.phar
+
+230d28fb29f3c6c07ab2382390bef313e36de17868b2bd23b2e070554cae23d2  /opt/jingfaka/bin/composer-1.10.27.phar
+You are using Composer 1 which is deprecated. You should upgrade to Composer 2, see https://blog.packagist.com/deprecating-composer-1-support/
+Loading composer repositories with package information
+Installing dependencies from lock file
+Warning: The lock file is not up to date with the latest changes in composer.json. You may be getting outdated dependencies. It is recommended that you run `composer update` or `composer update <package name>`.
+Nothing to install or update
+Package endroid/qrcode is abandoned, you should avoid using it. Use endroid/qr-code instead.
+Package phpoffice/phpexcel is abandoned, you should avoid using it. Use phpoffice/phpspreadsheet instead.
+Generating autoload files
+Do not run Composer as root/super user! See https://getcomposer.org/root for details
+composer-plugin-api  1.1.0     success
+ext-gd               7.0.33    success
+ext-intl             1.1.0     success
+ext-json             1.4.0     success
+ext-libxml           7.0.33    success
+ext-SimpleXML        7.0.33    success
+ext-xml              7.0.33    success
+ext-xmlwriter        7.0.33    success
+php                  7.0.33    success

@@ -1,0 +1,55 @@
+Launchpad PPA signing fingerprint: B8DC7E53946656EFBCE4C1DD71DAEAAB4AD4CAB6
+gpg: directory '/root/.gnupg' created
+gpg: keybox '/root/.gnupg/pubring.kbx' created
+gpg: /root/.gnupg/trustdb.gpg: trustdb created
+Hit:1 https://download.docker.com/linux/ubuntu noble InRelease
+Hit:2 http://archive.ubuntu.com/ubuntu noble InRelease
+Get:3 http://archive.ubuntu.com/ubuntu noble-updates InRelease [126 kB]
+Get:4 http://security.ubuntu.com/ubuntu noble-security InRelease [126 kB]
+Get:5 http://archive.ubuntu.com/ubuntu noble-backports InRelease [126 kB]
+Get:6 https://ppa.launchpadcontent.net/ondrej/php/ubuntu noble InRelease [24.3 kB]
+Get:7 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 Components [181 kB]
+Get:8 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Components [388 kB]
+Get:9 https://ppa.launchpadcontent.net/ondrej/php/ubuntu noble/main amd64 Packages [229 kB]
+Get:10 http://security.ubuntu.com/ubuntu noble-security/main amd64 Components [46.4 kB]
+Get:11 http://archive.ubuntu.com/ubuntu noble-updates/multiverse amd64 Components [940 B]
+Get:12 http://archive.ubuntu.com/ubuntu noble-backports/main amd64 Components [5744 B]
+Get:13 http://archive.ubuntu.com/ubuntu noble-backports/universe amd64 Components [12.6 kB]
+Get:14 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Components [76.3 kB]
+Get:15 https://ppa.launchpadcontent.net/ondrej/php/ubuntu noble/main Translation-en [45.2 kB]
+Fetched 1388 kB in 3s (449 kB/s)
+Reading package lists...
+php7.0-fpm:
+  Installed: (none)
+  Candidate: 7.0.33-92+ubuntu24.04.1+deb.sury.org+1
+  Version table:
+     7.0.33-92+ubuntu24.04.1+deb.sury.org+1 100
+        100 https://ppa.launchpadcontent.net/ondrej/php/ubuntu noble/main amd64 Packages
+php7.0-cli:
+  Installed: (none)
+  Candidate: 7.0.33-92+ubuntu24.04.1+deb.sury.org+1
+  Version table:
+     7.0.33-92+ubuntu24.04.1+deb.sury.org+1 100
+        100 https://ppa.launchpadcontent.net/ondrej/php/ubuntu noble/main amd64 Packages
+mariadb-server-core:
+  Installed: (none)
+  Candidate: 1:10.11.14-0ubuntu0.24.04.1
+  Version table:
+     1:10.11.14-0ubuntu0.24.04.1 500
+        500 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages
+     1:10.11.13-0ubuntu0.24.04.1 500
+        500 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages
+     1:10.11.7-2ubuntu2 500
+        500 http://archive.ubuntu.com/ubuntu noble/universe amd64 Packages
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Some packages could not be installed. This may mean that you have
+requested an impossible situation or if you are using the unstable
+distribution that some required packages have not yet been created
+or been moved out of Incoming.
+The following information may help to resolve the situation:
+
+The following packages have unmet dependencies:
+ php-common : Breaks: php7.0-common but 7.0.33-92+ubuntu24.04.1+deb.sury.org+1 is to be installed
+E: Unable to correct problems, you have held broken packages.

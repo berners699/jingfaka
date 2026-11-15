@@ -1,0 +1,93 @@
+nginx version: nginx/1.30.6
+built by gcc 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04.1)
+built with OpenSSL 3.5.4 30 Sep 2025
+TLS SNI support enabled
+configure arguments: --user=www --group=www --prefix=/www/server/nginx --add-module=/www/server/nginx/src/ngx_devel_kit --add-module=/www/server/nginx/src/lua_nginx_module --add-module=/www/server/nginx/src/ngx_cache_purge --add-module=/www/server/nginx/src/nginx-sticky-module-ng-1.3.0 --with-openssl=/www/server/nginx/src/openssl --with-pcre=pcre-8.43 --with-http_v2_module --with-stream --with-stream_ssl_module --with-stream_ssl_preread_module --with-http_stub_status_module --with-http_ssl_module --with-http_image_filter_module --with-http_gzip_static_module --with-http_gunzip_module --with-ipv6 --with-http_sub_module --with-http_flv_module --with-http_addition_module --with-http_realip_module --with-http_mp4_module --with-http_auth_request_module --add-module=/www/server/nginx/src/ngx_http_substitutions_filter_module-master --with-ld-opt=-Wl,-E --with-cc-opt=-Wno-error --with-ld-opt=-ljemalloc --with-http_dav_module --add-module=/www/server/nginx/src/nginx-dav-ext-module --with-http_v3_module
+# /etc/systemd/system/nginx.service
+[Unit]
+Description=nginx - high performance web server (BT Panel)
+Documentation=http://nginx.org/en/docs/
+After=network-online.target remote-fs.target nss-lookup.target
+Wants=network-online.target
+
+[Service]
+Type=forking
+PIDFile=/www/server/nginx/logs/nginx.pid
+ExecStartPre=-/www/server/nginx/sbin/nginx -t -c /www/server/nginx/conf/nginx.conf
+ExecStart=/www/server/nginx/sbin/nginx -c /www/server/nginx/conf/nginx.conf
+ExecReload=/bin/kill -s HUP $MAINPID
+ExecStop=/bin/kill -s QUIT $MAINPID
+TimeoutStopSec=5
+KillMode=mixed
+
+LimitNOFILE=51200
+StartLimitBurst=10
+StartLimitIntervalSec=60s
+Restart=no
+
+[Install]
+WantedBy=multi-user.target
+mariadb-server-core:
+  Installed: (none)
+  Candidate: 1:10.11.14-0ubuntu0.24.04.1
+  Version table:
+     1:10.11.14-0ubuntu0.24.04.1 500
+        500 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages
+     1:10.11.13-0ubuntu0.24.04.1 500
+        500 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages
+     1:10.11.7-2ubuntu2 500
+        500 http://archive.ubuntu.com/ubuntu noble/universe amd64 Packages
+mariadb-client-core:
+  Installed: (none)
+  Candidate: 1:10.11.14-0ubuntu0.24.04.1
+  Version table:
+     1:10.11.14-0ubuntu0.24.04.1 500
+        500 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 Packages
+     1:10.11.13-0ubuntu0.24.04.1 500
+        500 http://security.ubuntu.com/ubuntu noble-security/universe amd64 Packages
+     1:10.11.7-2ubuntu2 500
+        500 http://archive.ubuntu.com/ubuntu noble/universe amd64 Packages
+docker.list
+ubuntu.sources
+total 40
+drw------- 3 root root 4096 Nov 13 02:59 .
+drw------- 8 root root 4096 Nov 12 18:22 ..
+-rw------- 1 root root  287 Nov 12 18:22 0.fastcgi_cache.conf
+-rw------- 1 root root 2051 Nov 12 18:50 0.site_total_log_format.conf
+-rw------- 1 root root   77 Nov 12 18:21 0.websocket.conf
+-rw------- 1 root root  445 Nov 13 02:59 orion-key-usdt.conf
+-rw------- 1 root root  800 Nov 13 02:29 orion-key.conf
+-rw------- 1 root root 3200 Nov 12 18:50 phpfpm_status.conf
+drw------- 2 root root 4096 Nov 12 18:50 tcp
+-rw------- 1 root root  169 Nov 12 18:50 waf2monitor_data.conf
+Status: active
+
+To                         Action      From
+--                         ------      ----
+20/tcp                     ALLOW       Anywhere
+21/tcp                     ALLOW       Anywhere
+22/tcp                     ALLOW       Anywhere
+80/tcp                     ALLOW       Anywhere
+443/tcp                    ALLOW       Anywhere
+888/tcp                    ALLOW       Anywhere
+8888/tcp                   ALLOW       Anywhere
+34806/tcp                  ALLOW       Anywhere
+39000:40000/tcp            ALLOW       Anywhere
+8080/tcp                   ALLOW       Anywhere                   # Orion USDT gateway
+20/tcp (v6)                ALLOW       Anywhere (v6)
+21/tcp (v6)                ALLOW       Anywhere (v6)
+22/tcp (v6)                ALLOW       Anywhere (v6)
+80/tcp (v6)                ALLOW       Anywhere (v6)
+443/tcp (v6)               ALLOW       Anywhere (v6)
+888/tcp (v6)               ALLOW       Anywhere (v6)
+8888/tcp (v6)              ALLOW       Anywhere (v6)
+34806/tcp (v6)             ALLOW       Anywhere (v6)
+39000:40000/tcp (v6)       ALLOW       Anywhere (v6)
+8080/tcp (v6)              ALLOW       Anywhere (v6)              # Orion USDT gateway
+
+/usr/sbin/nft
+port=80 200
+port=8080 200
+port=8083 404
+port=3000 200
+port=8881 200

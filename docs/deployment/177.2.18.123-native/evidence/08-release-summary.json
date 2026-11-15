@@ -1,0 +1,12 @@
+{
+  "release": "jingfaka-20261115T084055Z",
+  "overrides": [
+    "composer.json",
+    "application/database.php",
+    "application/extra/cloud.php",
+    "public/install/lock",
+    "application/config.php"
+  ],
+  "archive_sha256": "23d5eb20ca4c64088a38d379bc2fe97288002b08ce573cfb5306f0e72026b8bb",
+  "file_count": 10477
+}

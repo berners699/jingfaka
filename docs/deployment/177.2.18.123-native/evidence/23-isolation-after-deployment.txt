@@ -1,0 +1,40 @@
+cf312a87ca6d586f21226f80a3feb8eff22c012b00c9eb50e20b7e04a1d57441  /www/server/panel/vhost/nginx/orion-key.conf
+e0f3c38d88a511bbb7cfe00c171f89e44ded08e8f75310c7b06cf549e015fbef  /www/server/panel/vhost/nginx/orion-key-usdt.conf
+dd87d0dad8fd394fb7e5f0fbe6420bc2fc02a50196d144600b732b87771c65ef  /www/server/nginx/conf/nginx.conf
+port=80 200
+port=8080 200
+port=8083 404
+port=3000 200
+port=8881 200
+active
+State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess
+LISTEN 0      511          0.0.0.0:888        0.0.0.0:*    users:(("nginx",pid=931,fd=8),("nginx",pid=930,fd=8),("nginx",pid=929,fd=8))
+LISTEN 0      100          0.0.0.0:34806      0.0.0.0:*    users:(("BT-Panel",pid=1240,fd=6))
+LISTEN 0      4096       127.0.0.1:8881       0.0.0.0:*    users:(("docker-proxy",pid=1549,fd=8))
+LISTEN 0      511          0.0.0.0:8080       0.0.0.0:*    users:(("nginx",pid=931,fd=9),("nginx",pid=930,fd=9),("nginx",pid=929,fd=9))
+LISTEN 0      54         127.0.0.1:13307      0.0.0.0:*    users:(("mariadbd",pid=589438,fd=22))
+LISTEN 0      4096       127.0.0.1:3000       0.0.0.0:*    users:(("docker-proxy",pid=1608,fd=8))
+LISTEN 0      511          0.0.0.0:18080      0.0.0.0:*    users:(("nginx",pid=591154,fd=6),("nginx",pid=591152,fd=6))
+LISTEN 0      4096       127.0.0.1:8083       0.0.0.0:*    users:(("docker-proxy",pid=1583,fd=8))
+LISTEN 0      4096      127.0.0.54:53         0.0.0.0:*    users:(("systemd-resolve",pid=537,fd=17))
+LISTEN 0      511          0.0.0.0:80         0.0.0.0:*    users:(("nginx",pid=931,fd=10),("nginx",pid=930,fd=10),("nginx",pid=929,fd=10))
+LISTEN 0      4096         0.0.0.0:22         0.0.0.0:*    users:(("sshd",pid=568663,fd=3),("systemd",pid=1,fd=197))
+LISTEN 0      4096   127.0.0.53%lo:53         0.0.0.0:*    users:(("systemd-resolve",pid=537,fd=15))
+LISTEN 0      4096            [::]:22            [::]:*    users:(("sshd",pid=568663,fd=4),("systemd",pid=1,fd=198))
+               total        used        free      shared  buff/cache   available
+Mem:            1967        1187         119          26         866         780
+Swap:           1024           0        1024
+MainPID=589438
+MemoryCurrent=119238656
+MemoryMax=402653184
+Id=jingfaka-db.service
+
+MainPID=590157
+MemoryCurrent=30183424
+MemoryMax=402653184
+Id=jingfaka-php.service
+
+MainPID=591152
+MemoryCurrent=4001792
+MemoryMax=134217728
+Id=jingfaka-web.service

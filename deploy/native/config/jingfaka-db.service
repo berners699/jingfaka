@@ -1,0 +1,18 @@
+[Unit]
+Description=Jingfaka isolated native MariaDB
+After=network.target
+[Service]
+Type=simple
+User=jingfaka-db
+Group=jingfaka-db
+RuntimeDirectory=jingfaka-db
+RuntimeDirectoryMode=0755
+ExecStart=/usr/sbin/mariadbd --defaults-file=/etc/jingfaka/database.cnf
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=90
+MemoryMax=384M
+NoNewPrivileges=true
+PrivateTmp=true
+[Install]
+WantedBy=multi-user.target

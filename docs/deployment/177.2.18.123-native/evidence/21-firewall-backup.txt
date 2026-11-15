@@ -1,0 +1,30 @@
+Rule added
+Rule added (v6)
+Status: active
+
+To                         Action      From
+--                         ------      ----
+20/tcp                     ALLOW       Anywhere
+21/tcp                     ALLOW       Anywhere
+22/tcp                     ALLOW       Anywhere
+80/tcp                     ALLOW       Anywhere
+443/tcp                    ALLOW       Anywhere
+888/tcp                    ALLOW       Anywhere
+8888/tcp                   ALLOW       Anywhere
+34806/tcp                  ALLOW       Anywhere
+39000:40000/tcp            ALLOW       Anywhere
+8080/tcp                   ALLOW       Anywhere                   # Orion USDT gateway
+18080/tcp                  ALLOW       Anywhere                   # Jingfaka native isolated web
+20/tcp (v6)                ALLOW       Anywhere (v6)
+21/tcp (v6)                ALLOW       Anywhere (v6)
+22/tcp (v6)                ALLOW       Anywhere (v6)
+80/tcp (v6)                ALLOW       Anywhere (v6)
+443/tcp (v6)               ALLOW       Anywhere (v6)
+888/tcp (v6)               ALLOW       Anywhere (v6)
+8888/tcp (v6)              ALLOW       Anywhere (v6)
+34806/tcp (v6)             ALLOW       Anywhere (v6)
+39000:40000/tcp (v6)       ALLOW       Anywhere (v6)
+8080/tcp (v6)              ALLOW       Anywhere (v6)              # Orion USDT gateway
+18080/tcp (v6)             ALLOW       Anywhere (v6)              # Jingfaka native isolated web
+
+Backup created: /var/backups/jingfaka/20261115T085635Z

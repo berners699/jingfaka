@@ -1,0 +1,1 @@
+First external HTTP attempt: connection to http://177.2.18.123:18080/ timed out after 30 seconds. No HTTP response received. Existing external ports 22/80/8080 were reachable in the later comparison; see evidence/24 and 25. Public acceptance remains pending upstream rule change.

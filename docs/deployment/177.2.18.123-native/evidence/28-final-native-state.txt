@@ -1,0 +1,15 @@
+Tables: 89
+GRANT USAGE ON *.* TO `jingfaka`@`127.0.0.1` [credential hash redacted]
+GRANT SELECT, INSERT, UPDATE, DELETE ON `jingfaka`.* TO `jingfaka`@`127.0.0.1`
+f33e1794b095d5b7f4e5f970f265bf093aece6281b1d46c14cd9461611e32790  /srv/jingfaka/current/application/config.php
+14e0b49d13a2956faf17d329d348edd17fa717771100cd066afeecbe35c4a06f  /srv/jingfaka/current/composer.json
+0abbdb22784b33338d0e1d92145deeadb74eb75dcef149e71be0c47c8f829e2d  /srv/jingfaka/current/composer.lock
+dfa21cc26cf93c5f25b7faedef14670d9e69ea8c860007029a61e20daf586657  /etc/jingfaka/nginx/nginx.conf
+3ac5a3f1caa6916b1c222e7cf6fa85bb9f92edc86088a4f09a7125680c400cbf  /etc/jingfaka/php-fpm.conf
+1e1cc0025243b0a43d138f37270212fe743fb49c8335ecd4594a8f5505a538dc  /etc/jingfaka/database.cnf
+active
+active
+active
+enabled
+enabled
+enabled

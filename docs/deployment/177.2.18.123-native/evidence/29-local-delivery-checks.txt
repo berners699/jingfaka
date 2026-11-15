@@ -1,0 +1,9 @@
+test_clean_clone_builds_private_release_without_changing_source (test_package.PackageTests.test_clean_clone_builds_private_release_without_changing_source) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.030s
+
+OK
+
+Additional checks: staged credentials/artifact exclusion, Python syntax, Markdown relative links and code fences, shell syntax, git diff --cached --check: PASS.
+Remote main had no commits ahead of local HEAD before delivery commit.

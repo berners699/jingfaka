@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="880" viewBox="0 0 900 880">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#64748b"/></marker></defs>
+<rect width="900" height="880" fill="#f8fafc"/>
+<g stroke="#64748b" stroke-width="2" fill="none" marker-end="url(#a)">
+<path d="M260 72H330"/>
+<path d="M440 104V150"/>
+<path d="M440 220V270"/>
+<path d="M440 340V370H145V400"/>
+<path d="M440 340V370H395V400"/>
+<path d="M440 340V370H645V400"/>
+<path d="M145 484V520H440V550"/>
+<path d="M395 484V520H440V550"/>
+<path d="M645 484V520H440V550"/>
+<path d="M440 620V660H150V700"/>
+<path d="M440 620V700"/>
+<path d="M440 620V660H720V700"/>
+<path d="M780 620V650H150V700"/>
+</g>
+<g font-family="PingFang SC,Microsoft YaHei,sans-serif" text-anchor="middle" fill="#0f172a">
+<rect x="60" y="40" width="200" height="64" rx="12" fill="#dbeafe" stroke="#94a3b8"/>
+<text x="160.0" y="78.0" font-size="16">买家 / 商户 / 管理员</text>
+<rect x="330" y="40" width="220" height="64" rx="12" fill="#dbeafe" stroke="#94a3b8"/>
+<text x="440.0" y="78.0" font-size="16">浏览器 · PC / Mobile</text>
+<rect x="330" y="150" width="220" height="70" rx="12" fill="#e0e7ff" stroke="#94a3b8"/>
+<text x="440.0" y="191.0" font-size="16">Nginx → public 入口</text>
+<rect x="240" y="270" width="400" height="70" rx="12" fill="#e0e7ff" stroke="#94a3b8"/>
+<text x="440.0" y="311.0" font-size="16">ThinkPHP 5.0.24 · 多模块单体</text>
+<rect x="40" y="400" width="210" height="84" rx="12" fill="#dcfce7" stroke="#94a3b8"/>
+<text x="145.0" y="436.0" font-size="16">index / shop</text>
+<text x="145.0" y="460.0" font-size="16">门户 · 店铺 · 下单查询</text>
+<rect x="290" y="400" width="210" height="84" rx="12" fill="#dcfce7" stroke="#94a3b8"/>
+<text x="395.0" y="436.0" font-size="16">merchant / manage / admin</text>
+<text x="395.0" y="460.0" font-size="16">商户 · 运营 · 权限</text>
+<rect x="540" y="400" width="210" height="84" rx="12" fill="#dcfce7" stroke="#94a3b8"/>
+<text x="645.0" y="436.0" font-size="16">pay / payment / wechat</text>
+<text x="645.0" y="460.0" font-size="16">收款 · 代付 · 微信</text>
+<rect x="240" y="550" width="400" height="70" rx="12" fill="#fef3c7" stroke="#94a3b8"/>
+<text x="440.0" y="591.0" font-size="16">common 模型 / extend 服务 / SDK</text>
+<rect x="50" y="700" width="200" height="70" rx="12" fill="#fee2e2" stroke="#94a3b8"/>
+<text x="150.0" y="741.0" font-size="16">MySQL · 89 张表</text>
+<rect x="330" y="700" width="200" height="70" rx="12" fill="#fee2e2" stroke="#94a3b8"/>
+<text x="430.0" y="741.0" font-size="16">文件缓存 / 会话 / 上传</text>
+<rect x="610" y="700" width="220" height="70" rx="12" fill="#fee2e2" stroke="#94a3b8"/>
+<text x="720.0" y="741.0" font-size="16">支付 / 通知 / 外部平台</text>
+<rect x="700" y="550" width="160" height="70" rx="12" fill="#fef3c7" stroke="#94a3b8"/>
+<text x="780.0" y="591.0" font-size="16">CLI 定时任务</text>
+<text x="450" y="825" font-size="16">鲸发卡 · 当前源码架构概览</text>
+<text x="450" y="852" font-size="13" fill="#475569">静态分析；关键交易含混淆实现；外部集成与运行行为未实测</text>
+</g></svg>

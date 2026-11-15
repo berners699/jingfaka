@@ -1,0 +1,116 @@
+<!doctype html>
+<html data-dpr="1" style="font-size: 54px">
+  <head>
+     <meta charset="utf-8" />
+        <title>用户登录 - {:sysconf('site_name')}</title>
+        <meta name="keywords" content="{:sysconf('site_keywords')}" />
+        <meta name="description" content="{:sysconf('site_desc')}" />
+        <link rel="shortcut icon" href="{:sysconf('browser_icon')}" />
+    <link
+      href="__RES__/app2/mengcheng.css"
+      rel="stylesheet"
+    />
+<style data-id="immersive-translate-input-injected-css">.immersive-translate-input{position:absolute;top:0;right:0;left:0;bottom:0;z-index:2147483647;display:flex;justify-content:center;align-items:center}.immersive-translate-attach-loading::after{content:" ";--loading-color:#f78fb6;width:6px;height:6px;border-radius:50%;display:block;margin:12px auto;position:relative;color:#fff;left:-100px;box-sizing:border-box;animation:immersiveTranslateShadowRolling 1.5s linear infinite;position:absolute;top:50%;left:50%;transform:translate(-2000%,-50%);z-index:100}.immersive-translate-loading-spinner{vertical-align:middle!important;width:10px!important;height:10px!important;display:inline-block!important;margin:0 4px!important;border:2px rgba(221,244,255,.6) solid!important;border-top:2px rgba(0,0,0,.375) solid!important;border-left:2px rgba(0,0,0,.375) solid!important;border-radius:50%!important;padding:0!important;-webkit-animation:immersive-translate-loading-animation .6s infinite linear!important;animation:immersive-translate-loading-animation .6s infinite linear!important}@-webkit-keyframes immersive-translate-loading-animation{from{-webkit-transform:rotate(0)}to{-webkit-transform:rotate(359deg)}}@keyframes immersive-translate-loading-animation{from{transform:rotate(0)}to{transform:rotate(359deg)}}.immersive-translate-input-loading{--loading-color:#f78fb6;width:6px;height:6px;border-radius:50%;display:block;margin:12px auto;position:relative;color:#fff;left:-100px;box-sizing:border-box;animation:immersiveTranslateShadowRolling 1.5s linear infinite}@keyframes immersiveTranslateShadowRolling{0%{box-shadow:0 0 rgba(255,255,255,0),0 0 rgba(255,255,255,0),0 0 rgba(255,255,255,0),0 0 rgba(255,255,255,0)}12%{box-shadow:100px 0 var(--loading-color),0 0 rgba(255,255,255,0),0 0 rgba(255,255,255,0),0 0 rgba(255,255,255,0)}25%{box-shadow:110px 0 var(--loading-color),100px 0 var(--loading-color),0 0 rgba(255,255,255,0),0 0 rgba(255,255,255,0)}36%{box-shadow:120px 0 var(--loading-color),110px 0 var(--loading-color),100px 0 var(--loading-color),0 0 rgba(255,255,255,0)}50%{box-shadow:130px 0 var(--loading-color),120px 0 var(--loading-color),110px 0 var(--loading-color),100px 0 var(--loading-color)}62%{box-shadow:200px 0 rgba(255,255,255,0),130px 0 var(--loading-color),120px 0 var(--loading-color),110px 0 var(--loading-color)}75%{box-shadow:200px 0 rgba(255,255,255,0),200px 0 rgba(255,255,255,0),130px 0 var(--loading-color),120px 0 var(--loading-color)}87%{box-shadow:200px 0 rgba(255,255,255,0),200px 0 rgba(255,255,255,0),200px 0 rgba(255,255,255,0),130px 0 var(--loading-color)}100%{box-shadow:200px 0 rgba(255,255,255,0),200px 0 rgba(255,255,255,0),200px 0 rgba(255,255,255,0),200px 0 rgba(255,255,255,0)}}.immersive-translate-search-recomend{border:1px solid #dadce0;border-radius:8px;padding:16px;margin-bottom:16px;position:relative;font-size:16px}.immersive-translate-search-enhancement-en-title{color:#4d5156}@media (prefers-color-scheme:dark){.immersive-translate-search-recomend{border:1px solid #3c4043}.immersive-translate-close-action svg{fill:#bdc1c6}.immersive-translate-search-enhancement-en-title{color:#bdc1c6}}.immersive-translate-search-settings{position:absolute;top:16px;right:16px;cursor:pointer}.immersive-translate-search-time{font-size:12px;margin:4px 0 24px;color:#70757a}.immersive-translate-expand-items{display:none}.immersive-translate-search-more{margin-top:16px;font-size:14px}.immersive-translate-modal{display:none;position:fixed;z-index:2147483647;left:0;top:0;width:100%;height:100%;overflow:auto;background-color:#000;background-color:rgba(0,0,0,.4);font-size:15px}.immersive-translate-modal-content{background-color:#fefefe;margin:10% auto;padding:40px 24px 24px;border:1px solid #888;border-radius:10px;width:80%;max-width:270px;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,Cantarell,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";position:relative}@media screen and (max-width:768px){.immersive-translate-modal-content{margin:50% auto!important}}.immersive-translate-modal .immersive-translate-modal-content-in-input{max-width:500px}.immersive-translate-modal-content-in-input .immersive-translate-modal-body{text-align:left;max-height:unset}.immersive-translate-modal-title{text-align:center;font-size:16px;font-weight:700;color:#333}.immersive-translate-modal-body{text-align:center;font-size:14px;font-weight:400;color:#333;word-break:break-all;margin-top:24px}@media screen and (max-width:768px){.immersive-translate-modal-body{max-height:250px;overflow-y:auto}}.immersive-translate-close{color:#666;position:absolute;right:16px;top:16px;font-size:20px;font-weight:700}.immersive-translate-close:focus,.immersive-translate-close:hover{color:#000;text-decoration:none;cursor:pointer}.immersive-translate-modal-footer{display:flex;justify-content:center;flex-wrap:wrap;margin-top:24px}.immersive-translate-btn{width:fit-content;color:#fff;background-color:#ea4c89;border:none;font-size:16px;margin:0 8px;padding:9px 30px;border-radius:5px;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background-color .3s ease}.immersive-translate-btn:hover{background-color:#f082ac}.immersive-translate-cancel-btn{background-color:#596b78}.immersive-translate-cancel-btn:hover{background-color:#415461}.immersive-translate-action-btn{background-color:transparent;color:#ea4c89;border:1px solid #ea4c89}.immersive-translate-btn svg{margin-right:5px}.immersive-translate-link{cursor:pointer;user-select:none;-webkit-user-drag:none;text-decoration:none;color:#007bff;-webkit-tap-highlight-color:rgba(0,0,0,.1)}.immersive-translate-primary-link{cursor:pointer;user-select:none;-webkit-user-drag:none;text-decoration:none;color:#ea4c89;-webkit-tap-highlight-color:rgba(0,0,0,.1)}.immersive-translate-modal input[type=radio]{margin:0 6px;cursor:pointer}.immersive-translate-modal label{cursor:pointer}.immersive-translate-close-action{position:absolute;top:2px;right:0;cursor:pointer}</style>
+  </head>
+  <body style="font-size: 12px">
+    <div id="app">
+      <div id="login" class="Router" style="min-height: 23.8667rem">
+        <div class="body_box">
+          <div class="hidex_logo">
+            <div>登录账号</div>
+            <div>
+              <img
+                src="data:image/png;base64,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"
+              />
+              <span>{:sysconf('site_name')}，一站式卡密寄售服务</span>
+            </div>
+          </div>
+		  <form class="login-form" role="form" method="post" action="/login/userlogin">  
+    <input type="hidden" name="__token__" value="{$Request.token|htmlentities}" />  
+    <div class="row">  
+        <div class="zhangh_box">  
+            <div class="form-group position-relative">  
+                <div class="hide_text">用户名</div>  
+                <input placeholder="请输入用户名" type="text" name="username" id="username" value="" required="" />  
+                <span></span>  
+            </div>  
+            <div class="form-group position-relative">  
+                <div class="hide_text">密码</div>  
+                <input type="password" name="password" id="password" class="form-control pl-5" placeholder="请输入密码" required=""/>  
+            </div>  
+            <p onclick="window.location.href='/login/retpwd';">忘记密码?</p>  
+        </div>  
+        <button class="logbtn" type="submit" id="login_btn">登 录</button>  
+        <div class="yz_login" onclick="window.location.href='/register';">返 回 注 册</div>  
+    </div>  
+</form>
+        </div>
+        <div class="down_app">
+          <div>
+            <span
+              ><img
+               src=""
+			   />使用{:sysconf('site_name')}APP</span
+            >
+            <span onclick="window.location.href='/index/plugin/appdown.html';">下载APP</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div data-v-822c844e="" class="toast" style="display: none"></div>
+    <div tabindex="-1" role="dialog" aria-hidden="true" class="pswp">
+      <div class="pswp__bg"></div>
+      <div class="pswp__scroll-wrap">
+        <div class="pswp__container">
+          <div class="pswp__item"></div>
+          <div class="pswp__item"></div>
+          <div class="pswp__item"></div>
+        </div>
+        <div class="pswp__ui pswp__ui--hidden">
+          <div class="pswp__top-bar">
+            <div class="pswp__counter"></div>
+            <button
+              title="Close (Esc)"
+              class="pswp__button pswp__button--close"
+            ></button>
+            <button
+              title="Share"
+              class="pswp__button pswp__button--share"
+            ></button>
+            <button
+              title="Toggle fullscreen"
+              class="pswp__button pswp__button--fs"
+            ></button>
+            <button
+              title="Zoom in/out"
+              class="pswp__button pswp__button--zoom"
+            ></button>
+            <div class="pswp__preloader">
+              <div class="pswp__preloader__icn">
+                <div class="pswp__preloader__cut">
+                  <div class="pswp__preloader__donut"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap"
+          >
+            <div class="pswp__share-tooltip"></div>
+          </div>
+          <button
+            title="Previous (arrow left)"
+            class="pswp__button pswp__button--arrow--left"
+          ></button>
+          <button
+            title="Next (arrow right)"
+            class="pswp__button pswp__button--arrow--right"
+          ></button>
+          <div class="pswp__caption">
+            <div class="pswp__caption__center"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

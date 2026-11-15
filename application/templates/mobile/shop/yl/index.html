@@ -1,0 +1,33 @@
+{extend name="./layout"}
+
+{block name="content"}
+
+
+<section class="category">
+    <div class="category_title d-flex align-content-center">
+        <img src="/muban/yl1.png" alt="/"><span>选择分类</span>
+    </div>
+    <input name="cateid" id="cateid" type='hidden'/>
+    <div class="category_list">
+
+        {foreach $categorys as $k=>$v}
+        <div style="cursor:pointer" class="category_box {if $k==0}active{/if}" data-cateid="{$v.id}">
+            <div class="cate_name">{$v.name}</div>
+            <div class="cate_desc">包含{$v.count}种商品</div>
+        </div>
+        {/foreach}
+
+
+    </div>
+</section>
+
+<section class="goods">
+    <div class="goods_title d-flex align-content-center">
+        <img src="/muban/yl2.png" alt="/"><span>选择商品</span>
+    </div>
+    <input name="goodid" id="goodid" type='hidden'/>
+    <div class="goods_list" style="max-height: 380px;overflow-x: auto;">
+    </div>
+</section>
+
+{/block}

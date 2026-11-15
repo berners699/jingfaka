@@ -1,0 +1,98 @@
+{extend name='./content'}
+
+{block name="content"}
+
+<!-- 表单搜索 开始 -->
+<div class="layui-form-item">
+    <button  type="button" class="layui-btn" onclick="createApp()">创建子商户号</button>
+    <a target="_blank" class="btn btn-primary  text-white" href="{$gateway}/index/User/download">监控下载</a>
+    <a target="_blank" class="btn btn-primary  text-white" href="{$gateway}/index/User/help">使用帮助</a>
+
+</div>
+
+<form onsubmit="return false;" data-auto="true" method="post">
+    <table class="layui-table" lay-skin="line" lay-size="sm">
+        <thead>
+            <tr>
+                <th class='text-center'>ID</th>
+                <th class='text-center'>APPID</th>
+                <th class='text-center'>APPKEY</th>
+                <th class='text-center'>支付宝UID</th>
+                <th class='text-center'>快速配置口令</th>
+                <th class='text-center'>创建时间</th>
+                <th class='text-center'>操作</th>
+            </tr>
+        </thead>
+        <tbody>
+            {foreach $list as $v}
+            <tr>
+                <td class='text-center'>{$v.id}</td>
+                <td class='text-center'>{$v.appid}</td>
+                <td class='text-center'>{$v.appkey}</td>
+                <td class='text-center'>{$v.alipay_uid}</td>
+                <td class='text-center'>{$v.wordkey}</td>
+                <td class='text-center'>{$v.create_at|date="Y-m-d H:i:s",###}</td>
+                <td class='text-center'>
+                    <a href="javascript:;"  data-modal="{:url('codepayAppedit',['id'=>$v.id])}" data-title="编辑">编辑</a>
+                    <a href="javascript:;" onclick="del(this, '{$v.id}')">删除</a>
+                </td>
+            </tr>
+            {/foreach}
+        </tbody>
+    </table>
+</form>
+{$page}
+
+<script>
+    layui.use('form', function () {
+        var form = layui.form; //只有执行了这一步，部分表单元素才会自动修饰成功
+        form.render();
+    });
+    layui.use('laydate', function () {
+        var laydate = layui.laydate;
+        //日期范围
+        laydate.render({
+            elem: '#date_range',
+            range: true
+        });
+    });
+    function createApp() {
+        layer.confirm('确认要创建子商户号吗？', function (index) {
+            $.ajax({
+                url: "{:url('codepayApplist')}",
+                type: 'post',
+                data: 'act=createapp',
+                success: function (res) {
+                    if (res.code == 1) {
+                        layer.msg("操作成功");
+                        setTimeout(function () {
+                            location.reload();
+                        }, 200);
+                    } else {
+                        layer.alert(res.msg);
+                    }
+                }
+            });
+        });
+    }
+    function del(obj, id) {
+        layer.confirm('确认要删除此项吗？', function (index) {
+            $.ajax({
+                url: "{:url('codepayApplist')}",
+                type: 'post',
+                data: 'act=del&id=' + id,
+                success: function (res) {
+                    if (res.code == 1) {
+                        layer.msg("操作成功");
+                        setTimeout(function () {
+                            location.reload();
+                        }, 200);
+                    } else {
+                        layer.alert(res.msg);
+                    }
+                }
+            });
+        });
+    }
+</script>
+{/block}

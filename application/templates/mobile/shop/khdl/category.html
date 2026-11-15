@@ -1,0 +1,37 @@
+{extend name="./layout"}
+
+{block name="content"}
+
+
+<section class="category">
+    <div class="category_title d-flex align-content-center">
+        <span>选择分类</span>
+    </div>
+    <input type="hidden" name="cateid" id="cateid" value="{$category.id}">
+    <div class="category_list">
+
+        <div style="cursor:pointer" class="category_box active" data-cateid="{$category.id}">
+            
+            <div class="cate_name">{$category.name}</div>
+            <div class="cate_desc">包含{$category.count}种商品</div>
+        </div>
+
+    </div>
+</section>
+
+<section class="goods">
+    <div class="goods_title d-flex align-content-center">
+        <span>选择商品</span>
+    </div>
+    <input name="goodid" id="goodid" type='hidden'/>
+    <div class="goods_list" style="max-height: 380px;overflow-x: auto;">
+    </div>
+</section>
+
+
+<script>
+    $(function () {
+        selectcateid();
+    })
+</script>
+{/block}

@@ -1,0 +1,42 @@
+<style>
+    #account_id,#weight{
+        display: none;
+    }
+</style>
+<form class="layui-form layui-box" style='padding:25px 30px 20px 0' action="__SELF__" data-auto="true" method="post">
+    <div class="layui-form-item">
+        <label class="layui-form-label">APPID</label>
+        <div class="layui-input-block">
+            <input type="text" name="appid" placeholder="APPID" autocomplete="off" class="layui-input" value="{$app.appid|default=''}" style="background: #e9e9e9">
+        </div>
+
+    </div>
+    <div class="layui-form-item">
+        <label class="layui-form-label">APPKEY</label>
+        <div class="layui-input-block">
+            <input type="text" name="appkey" placeholder="APPKEY" autocomplete="off" class="layui-input" readonly value="{$app.appkey|default=''}" style="background: #e9e9e9">
+        </div>
+    </div>
+    <div class="layui-form-item">
+        <label class="layui-form-label">支付宝UID</label>
+        <div class="layui-input-block">
+            <input type="text" name="alipay_uid" placeholder="支付宝UID" autocomplete="off" class="layui-input" value="{$app.alipay_uid|default=''}">
+            <p class="help-block">使用支付宝必须填写，<a target="_blank" href="https://www.dedemao.com/alipay/authorize.php?scope=auth_base">点我一键快速获取</a></p>
+        </div>
+    </div>
+
+    <div class="layui-form-item">
+        <label class="layui-form-label">配置口令</label>
+        <div class="layui-input-block">
+            <input type="text" name="wordkey" placeholder="配置口令" autocomplete="off" class="layui-input" value="{$app.wordkey|default=''}">
+            <p class="help-block">自定义填写（至少6位），用于用于监控端快速配置参数，快速配置口令请勿泄露他人</p>
+        </div>
+    </div>
+
+    <div class="hr-line-dashed"></div>
+    <div class="layui-form-item text-center">
+        <input type="hidden" name="id" value="{$app.id|default=''}">
+        <button class="layui-btn" type="submit">保存</button>
+        <button class="layui-btn layui-btn-danger" type="button" data-confirm="确定要取消吗？" data-close="">取消</button>
+    </div>
+</form>

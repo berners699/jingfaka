@@ -1,0 +1,40 @@
+{
+    "result": "admin password reset",
+    "backup": "\/var\/backups\/jingfaka\/admin-recovery-20261121T072611Z",
+    "rows_changed": 1,
+    "business_data_reinitialized": false,
+    "failed_login_history_preserved": true
+}
+{
+    "database": {
+        "host": "127.0.0.1",
+        "port": "13307",
+        "name": "jingfaka",
+        "table_count": 89
+    },
+    "admin": {
+        "id": "10000",
+        "username": "admin",
+        "status": "1",
+        "is_deleted": "0",
+        "login_at": "2026-11-15 11:13:47",
+        "login_num": "4",
+        "matches_recorded_password": true
+    },
+    "php_timezone": "UTC",
+    "now": "2026-11-21T07:26:12+00:00",
+    "failed_today": "3",
+    "wrong_password_limit": "10",
+    "latest_failed_at": "2026-11-21T07:21:41+00:00",
+    "failed_attempts_matching_recorded_password": "0",
+    "log_columns": [
+        "id",
+        "ip",
+        "node",
+        "username",
+        "action",
+        "content",
+        "create_at"
+    ]
+}
+CAPTCHA saved to private server path; no credentials printed.

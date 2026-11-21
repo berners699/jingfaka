@@ -1,0 +1,56 @@
+Sat Nov 21 07:24:24 UTC 2026
+ 07:24:24 up 46 min,  1 user,  load average: 0.14, 0.10, 0.09
+/srv/jingfaka/releases/jingfaka-20261115T084055Z
+ExecStart={ path=/usr/sbin/mariadbd ; argv[]=/usr/sbin/mariadbd --defaults-file=/etc/jingfaka/database.cnf ; ignore_errors=no ; start_time=[Sat 2026-11-21 06:38:17 UTC] ; stop_time=[n/a] ; pid=795 ; code=(null) ; status=0/0 }
+Id=jingfaka-db.service
+ActiveState=active
+ActiveEnterTimestamp=Sat 2026-11-21 06:38:17 UTC
+
+ExecStart={ path=/usr/sbin/php-fpm7.0 ; argv[]=/usr/sbin/php-fpm7.0 --nodaemonize --fpm-config /etc/jingfaka/php-fpm.conf ; ignore_errors=no ; start_time=[Sat 2026-11-21 06:38:18 UTC] ; stop_time=[n/a] ; pid=974 ; code=(null) ; status=0/0 }
+Id=jingfaka-php.service
+ActiveState=active
+ActiveEnterTimestamp=Sat 2026-11-21 06:38:18 UTC
+
+ExecStart={ path=/opt/jingfaka/bin/nginx ; argv[]=/opt/jingfaka/bin/nginx -e /var/log/jingfaka/nginx-error.log -p /etc/jingfaka/nginx/ -c nginx.conf -g daemon off; ; ignore_errors=no ; start_time=[Sat 2026-11-21 06:38:18 UTC] ; stop_time=[n/a] ; pid=1014 ; code=(null) ; status=0/0 }
+Id=jingfaka-web.service
+ActiveState=active
+ActiveEnterTimestamp=Sat 2026-11-21 06:38:18 UTC
+{
+    "database": {
+        "host": "127.0.0.1",
+        "port": "13307",
+        "name": "jingfaka",
+        "table_count": 89
+    },
+    "admin": {
+        "id": "10000",
+        "username": "admin",
+        "status": "1",
+        "is_deleted": "0",
+        "login_at": "2026-11-15 11:13:47",
+        "login_num": "4",
+        "matches_recorded_password": false
+    },
+    "php_timezone": "UTC",
+    "now": "2026-11-21T07:24:24+00:00",
+    "failed_today": "3",
+    "wrong_password_limit": "10",
+    "latest_failed_at": "2026-11-21T07:21:41+00:00",
+    "failed_attempts_matching_recorded_password": "3",
+    "log_columns": [
+        "id",
+        "ip",
+        "node",
+        "username",
+        "action",
+        "content",
+        "create_at"
+    ]
+}
+/etc/jingfaka/credentials.json modified=2026-11-15 08:50:01.058413691 +0000
+/etc/jingfaka/database.php modified=2026-11-15 08:50:01.059413689 +0000
+/var/lib/jingfaka-db modified=2026-11-21 06:38:19.085000000 +0000
+ -3 65b5a4ad878d464bb7db30e5d6b6d5ba Sat 2026-11-14 08:36:54 UTC Sat 2026-11-14 09:47:09 UTC
+ -2 692eabdf8fb74d678a67124166ced333 Sat 2026-11-14 09:47:34 UTC Mon 2026-11-16 03:05:01 UTC
+ -1 ea88ae91354f4dc7b47b6aa64cbc0231 Mon 2026-11-16 04:24:52 UTC Fri 2026-11-20 00:55:01 UTC
+  0 e08b190412b940e38609072008fe4049 Sat 2026-11-21 06:38:10 UTC Sat 2026-11-21 07:23:37 UTC

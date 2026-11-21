@@ -1,0 +1,8 @@
+Password-management requests (time/method/path/status only):
+15/Nov/2026:11:14:07 +0000 POST /admin/index/pass.html 200
+Boot-sensitive units:
+jingfaka-db ExecStart=/usr/sbin/mariadbd --defaults-file=/etc/jingfaka/database.cnf
+jingfaka-php ExecStartPre=/usr/sbin/php-fpm7.0 -t --fpm-config /etc/jingfaka/php-fpm.conf
+jingfaka-php ExecStart=/usr/sbin/php-fpm7.0 --nodaemonize --fpm-config /etc/jingfaka/php-fpm.conf
+jingfaka-web ExecStartPre=/opt/jingfaka/bin/nginx -e /var/log/jingfaka/nginx-error.log -t -p /etc/jingfaka/nginx/ -c nginx.conf
+jingfaka-web ExecStart=/opt/jingfaka/bin/nginx -e /var/log/jingfaka/nginx-error.log -p /etc/jingfaka/nginx/ -c nginx.conf -g "daemon off;"

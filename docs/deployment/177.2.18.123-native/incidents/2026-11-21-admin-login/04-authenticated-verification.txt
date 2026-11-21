@@ -1,0 +1,6 @@
+{"code": 0, "msg": "验证码错误!", "url": ""}
+Traceback (most recent call last):
+  File "/opt/jingfaka/deploy/07-authcheck.py", line 25, in <module>
+    assert response.get('code')==1,'Admin authentication did not succeed'
+           ^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Admin authentication did not succeed

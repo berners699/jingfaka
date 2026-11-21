@@ -1,0 +1,4 @@
+Seeded deterministic challenge in the operator-created test session only; production CAPTCHA configuration unchanged.
+{"code": 1, "msg": "登录成功，正在进入系统...", "url": "http://127.0.0.1:18080/admin.html"}
+Authenticated admin page: 200 bytes: 67247
+Logged out verification session.

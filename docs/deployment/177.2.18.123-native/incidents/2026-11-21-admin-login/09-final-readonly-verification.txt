@@ -1,0 +1,32 @@
+{
+    "database": {
+        "host": "127.0.0.1",
+        "port": "13307",
+        "name": "jingfaka",
+        "table_count": 89
+    },
+    "admin": {
+        "id": "10000",
+        "username": "admin",
+        "status": "1",
+        "is_deleted": "0",
+        "login_at": "2026-11-21 07:32:56",
+        "login_num": "5",
+        "matches_recorded_password": true
+    },
+    "php_timezone": "UTC",
+    "now": "2026-11-21T07:34:20+00:00",
+    "failed_today": "3",
+    "wrong_password_limit": "10",
+    "latest_failed_at": "2026-11-21T07:21:41+00:00",
+    "failed_attempts_matching_recorded_password": "0",
+    "log_columns": [
+        "id",
+        "ip",
+        "node",
+        "username",
+        "action",
+        "content",
+        "create_at"
+    ]
+}

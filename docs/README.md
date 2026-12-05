@@ -9,6 +9,8 @@
 | [功能文档](功能文档.md) | 角色、功能矩阵、业务流程、路由、状态与验收 |
 | [源码清单](源码清单.md) | 全模块控制器与方法、数据库表结构摘要 |
 | [部署手册](deployment/部署手册.md) | 环境准备、安装、Nginx、计划任务、验收、备份恢复及排障 |
+| [Docker 部署与 HTTPS 手册](deployment/Docker部署手册.md) | Ubuntu 宿主机整理、Compose 部署、域名、证书及续期 |
+| [更换服务器教程](deployment/更换服务器教程.md) | Docker 镜像和业务数据备份、试恢复、DNS 切换与回滚 |
 | [177.2.18.123 原生部署记录](deployment/177.2.18.123-native/README.md) | 实际执行状态、服务器隔离、故障处理及验收记录 |
 | [CodeGraph](CodeGraph.md) | 安装结果、MCP 配置、索引与使用方式 |
 

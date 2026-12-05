@@ -20,7 +20,7 @@ $insert->execute([md5(getenv('DEV_ADMIN_PASSWORD'))]);
 $config = [
     'site_domain' => 'http://127.0.0.1:8080',
     'site_domain_res' => '/static',
-    'site_domain_short' => 'http://127.0.0.1:8080',
+    'site_domain_short' => '',
     'site_shop_domain' => 'http://127.0.0.1:8080',
     'admin_login_path' => 'admin',
     'login_auth' => '0',

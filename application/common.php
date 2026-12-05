@@ -624,32 +624,16 @@ function check_order_wordfilter($str) {
 function get_short_domain($url, $type = '') {
     if ($type === '') {
         $type = sysconf('site_domain_short');
-        if ($type === '') {
-            return '';
-        }
     }
-    $dwz = \app\common\util\DWZ::load($type);
-    switch ($type) {
-        case 'Baidu':
-            $shortDomain = $dwz->create($url);
-            break;
-        case 'Sina':
-            $shortDomain = $dwz->create($url);
-            break;
-        case 'U6':
-            $shortDomain = $dwz->create($url);
-            break;
-        case 'Suo':
-            $shortDomain = $dwz->create($url);
-            break;
-        default:
-            return '';
-            break;
-    }
-    if ($shortDomain === false) {
+
+    if (!in_array($type, ['Baidu', 'Sina', 'U6', 'Suo'], true)
+        || !class_exists('app\\common\\util\\dwz\\' . $type)) {
         return '';
     }
-    return $shortDomain;
+
+    $dwz = \app\common\util\DWZ::load($type);
+    $shortDomain = $dwz->create($url);
+    return $shortDomain === false ? '' : $shortDomain;
 }
 
 /**

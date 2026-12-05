@@ -200,10 +200,12 @@ dc run --rm --no-deps --entrypoint sh web -ec '
 
 写入实际 HTTPS 业务域名和本地静态资源路径。示例初始化器已关闭支付通道和自动提现。上线前用实际渠道配置替换初始化数据，先做测试交易。
 
+短网址功能由 `site_domain_short` 配置。空值表示禁用，启用时填写已安装的短网址服务标识，例如 `Suo`。
+
 ```bash
 dc exec -T db sh -ec 'MYSQL_PWD="$MYSQL_ROOT_PASSWORD" exec mysql -uroot "$MYSQL_DATABASE"' <<'SQL'
 UPDATE system_config SET value='https://shop.example.com'
-WHERE name IN ('site_domain', 'site_shop_domain', 'site_domain_short');
+WHERE name IN ('site_domain', 'site_shop_domain');
 UPDATE system_config SET value='/static' WHERE name='site_domain_res';
 UPDATE system_config SET value='local' WHERE name='storage_type';
 SQL

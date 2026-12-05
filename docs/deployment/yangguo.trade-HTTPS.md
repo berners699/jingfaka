@@ -41,8 +41,18 @@ systemctl list-timers certbot.timer
 
 现有站点的文件路径与 Docker 布局见 [Docker 部署记录](177.2.18.123-docker.md)。
 
-## 店铺链接修复待发布
+## 店铺链接修复重新部署
 
 2026-12-05（Asia/Dubai），已用 `01d402c` 重新部署本地 Docker Web 容器。商户登录页返回 HTTP 200，短网址回归检查通过，登录后从「店铺管理」点击「店铺链接」可查看店铺地址和二维码。
 
-线上 HTTPS 首页在发布前返回 HTTP 200。原 SSH 会话已到期，公钥登录被拒绝。线上代码发布、短网址配置核对和商户菜单验收待接通 SSH 后执行。`site_domain_short` 用于配置短网址服务，发现仍为本站 URL 时应清空该值；`site_domain` 和 `site_shop_domain` 使用实际站点域名。
+线上 SSH 会话恢复后，将 `/srv/jingfaka-docker` 的应用版本从 `c8761d8` 升至 `01d402c`。校验并更新 `application/common.php` 和 `docker/dev/init-dev.php`，将仍误填本站 URL 的 `site_domain_short` 清空，然后重启 Web 容器。旧版本源码基线、发布包和容器内文件均经 SHA-256 校验。
+
+首次发布在 Web 启动期间的 HTTP 探测失败，按回滚流程恢复文件和配置，并确认旧版本可访问。第二次发布等待 Web 就绪，检查入口重定向后的响应，所有发布检查通过。发布前的文件和短网址配置快照保存在服务器 root 私有目录 `/root/jingfaka-before-store-link.8HvOhamU`。
+
+| 检查 | 结果 |
+| --- | --- |
+| 源站及公网 HTTPS 首页、商户登录页、后台入口 | 最终响应 HTTP 200 |
+| 未登录访问商户店铺链接管理页 | HTTP 302 |
+| 容器内短网址回归检查 | 无效、缺失或禁用的短网址服务均安全返回空值 |
+| 已登录商户从「店铺管理」点击「店铺链接」 | 页面正常显示本站 HTTPS 店铺地址、复制入口及二维码 |
+| 运行状态 | Web 服务已重启，MySQL 容器健康 |

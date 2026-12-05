@@ -40,3 +40,9 @@ systemctl list-timers certbot.timer
 变更前的 IP 站点和应用 Cookie 配置备份在服务器 `/root/jingfaka-before-https.nkMYKiaZ`。需回滚时同步恢复原 IP 站点配置、两个应用配置及上述三个域名字段，再检查并重载 Nginx、重启 Web 容器。
 
 现有站点的文件路径与 Docker 布局见 [Docker 部署记录](177.2.18.123-docker.md)。
+
+## 店铺链接修复待发布
+
+2026-12-05（Asia/Dubai），已用 `01d402c` 重新部署本地 Docker Web 容器。商户登录页返回 HTTP 200，短网址回归检查通过，登录后从「店铺管理」点击「店铺链接」可查看店铺地址和二维码。
+
+线上 HTTPS 首页在发布前返回 HTTP 200。原 SSH 会话已到期，公钥登录被拒绝。线上代码发布、短网址配置核对和商户菜单验收待接通 SSH 后执行。`site_domain_short` 用于配置短网址服务，发现仍为本站 URL 时应清空该值；`site_domain` 和 `site_shop_domain` 使用实际站点域名。

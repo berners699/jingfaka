@@ -147,6 +147,9 @@ volumes:
 ```bash
 umask 077
 python3 docker/dev/prepare.py
+chmod 0755 .local/install
+chmod 0644 .local/install/lock
+install -d -m 0755 runtime
 grep -E '^MYSQL_(DATABASE|USER|PASSWORD|ROOT_PASSWORD)=' .local/dev.env > .local/db.env
 grep -E '^(MYSQL_DATABASE|MYSQL_USER|MYSQL_PASSWORD|DEV_CLOUD_KEY)=' .local/dev.env > .local/web.env
 

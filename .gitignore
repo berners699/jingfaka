@@ -1,5 +1,6 @@
 # Local CodeGraph index (regenerable; contains source metadata)
 .codegraph/
+.DS_Store
 
 # Local development credentials (never commit)
 .local/
